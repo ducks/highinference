@@ -1,0 +1,7 @@
+{% for c in cards %}
+<article class="strain-card">
+<a class="specimen-panel" href="{{ c.href }}" tabindex="-1" aria-hidden="true"><img src="{{ c.specimen }}" alt="" loading="lazy" width="400" height="330"><span class="specimen-label">{{ c.breeder }}</span></a>
+<div class="card-body"><div class="badges">{% for b in c.badges %}<span class="badge {{ b.canonical }}" title="{{ b.canonical }}">{{ b.name }}</span>{% endfor %}{% if c.badges.is_empty() %}<span class="badge">Classification pending</span>{% endif %}</div>
+<h3><a href="{{ c.href }}">{{ c.name }}</a></h3><p>{{ c.description }}</p><dl class="card-facts"><div><dt>Parameters</dt><dd>{{ c.params }}</dd></div><div><dt>Config. context</dt><dd>{{ c.context }}</dd></div><div><dt>License</dt><dd>{{ c.license }}</dd></div></dl></div>
+</article>
+{% endfor %}

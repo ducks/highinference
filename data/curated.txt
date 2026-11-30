@@ -1,0 +1,16 @@
+Qwen/Qwen2.5-1.5B
+Qwen/Qwen2.5-1.5B-Instruct
+Qwen/Qwen2.5-Math-1.5B
+deepseek-ai/DeepSeek-R1-Distill-Qwen-1.5B
+Qwen/Qwen2.5-7B
+Qwen/Qwen2.5-7B-Instruct
+Qwen/Qwen2.5-Math-7B
+deepseek-ai/DeepSeek-R1-Distill-Qwen-7B
+deepseek-ai/DeepSeek-R1
+bartowski/DeepSeek-R1-Distill-Qwen-1.5B-GGUF
+mistralai/Mistral-7B-v0.1
+HuggingFaceH4/zephyr-7b-beta
+mlabonne/Beagle14-7B
+mlabonne/NeuralBeagle14-7B
+HuggingFaceTB/SmolLM2-135M
+HuggingFaceTB/SmolLM2-135M-Instruct

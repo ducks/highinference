@@ -1,0 +1,17 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>{{ title }}</title><meta name="description" content="Find your strain. An independent field guide to open-weight AI models, their origins, and their adaptations.">
+<link rel="canonical" href="{{ canonical }}"><meta name="theme-color" content="#233e30">
+<link rel="icon" href="/static/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="/static/css/site.css">
+<script src="/static/js/htmx.min.js" defer></script><script src="/static/js/site.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<div class="topline"><span>LOCALLY GROWN. OPEN WEIGHTS.</span><span>An independent model field guide</span></div>
+<header class="site-header"><a class="brand" href="/" aria-label="High Inference home"><svg viewBox="0 0 40 48" aria-hidden="true"><path d="M20 43V11M20 29C4 29 4 17 4 17C18 16 20 29 20 29ZM20 24C35 24 36 10 36 10C22 12 20 24 20 24ZM20 16C10 8 20 1 20 1C29 8 20 16 20 16Z" fill="none" stroke="currentColor" stroke-width="2"/></svg><span>high inference<span class="brand-sub">THE OPEN-WEIGHT FIELD GUIDE</span></span></a><nav aria-label="Main navigation"><a href="/strains">Strains</a><a href="/breeders">Breeders</a><a href="/field-guide">Field guide</a></nav><button class="theme-toggle" type="button" aria-label="Switch color theme" title="Switch light / dark theme">◐</button></header>
+<main id="main">{% block content %}{% endblock %}</main>
+<footer><div><a class="footer-brand" href="/">high inference</a><p>Find your strain. Know your genetics.</p></div><div><a href="/field-guide#evidence">Our evidence standards</a><a href="/api/v1/taxonomy">Taxonomy API</a><a href="/strains">Browse the collection</a></div><p class="footer-note">Open weights ≠ unrestricted use.<br>Always read the model’s license.<br><span>Please infer responsibly.</span></p></footer>
+</body></html>

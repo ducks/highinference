@@ -1,0 +1,490 @@
+{
+  "source_url": "https://huggingface.co/api/models/mlabonne/Beagle14-7B",
+  "fetched_at": "2026-11-30T15:27:38.556441+00:00",
+  "etag": "W/\"1b9b-kiKpIvPxA62/xwnGbs6HJpElv7g\"",
+  "metadata": {
+    "_id": "65a4e96bcb2c2799ac98339e",
+    "id": "mlabonne/Beagle14-7B",
+    "private": false,
+    "pipeline_tag": "text-generation",
+    "library_name": "transformers",
+    "tags": [
+      "transformers",
+      "safetensors",
+      "mistral",
+      "text-generation",
+      "merge",
+      "mergekit",
+      "lazymergekit",
+      "fblgit/UNA-TheBeagle-7b-v1",
+      "argilla/distilabeled-Marcoro14-7B-slerp",
+      "base_model:argilla/distilabeled-Marcoro14-7B-slerp",
+      "base_model:merge:argilla/distilabeled-Marcoro14-7B-slerp",
+      "base_model:fblgit/UNA-TheBeagle-7b-v1",
+      "base_model:merge:fblgit/UNA-TheBeagle-7b-v1",
+      "license:cc-by-nc-4.0",
+      "model-index",
+      "text-generation-inference",
+      "endpoints_compatible",
+      "region:us"
+    ],
+    "downloads": 119,
+    "likes": 15,
+    "modelId": "mlabonne/Beagle14-7B",
+    "author": "mlabonne",
+    "sha": "c96dba5a911e1ba51c0b1e9e6d2eefeb474c9297",
+    "lastModified": "2024-03-04T15:17:41.000Z",
+    "gated": false,
+    "disabled": false,
+    "widgetData": [
+      {
+        "text": "Hi, what can you help me with?"
+      },
+      {
+        "text": "What is 84 * 3 / 2?"
+      },
+      {
+        "text": "Tell me an interesting fact about the universe!"
+      },
+      {
+        "text": "Explain quantum computing in simple terms."
+      }
+    ],
+    "model-index": [
+      {
+        "name": "Beagle14-7B",
+        "results": [
+          {
+            "task": {
+              "type": "text-generation",
+              "name": "Text Generation"
+            },
+            "dataset": {
+              "name": "AI2 Reasoning Challenge (25-Shot)",
+              "type": "ai2_arc",
+              "config": "ARC-Challenge",
+              "split": "test",
+              "args": {
+                "num_few_shot": 25
+              }
+            },
+            "metrics": [
+              {
+                "type": "acc_norm",
+                "value": 72.95,
+                "name": "normalized accuracy",
+                "verified": false
+              }
+            ],
+            "source": {
+              "url": "https://huggingface.co/spaces/HuggingFaceH4/open_llm_leaderboard?query=mlabonne/Beagle14-7B",
+              "name": "Open LLM Leaderboard"
+            }
+          },
+          {
+            "task": {
+              "type": "text-generation",
+              "name": "Text Generation"
+            },
+            "dataset": {
+              "name": "HellaSwag (10-Shot)",
+              "type": "hellaswag",
+              "split": "validation",
+              "args": {
+                "num_few_shot": 10
+              }
+            },
+            "metrics": [
+              {
+                "type": "acc_norm",
+                "value": 87.95,
+                "name": "normalized accuracy",
+                "verified": false
+              }
+            ],
+            "source": {
+              "url": "https://huggingface.co/spaces/HuggingFaceH4/open_llm_leaderboard?query=mlabonne/Beagle14-7B",
+              "name": "Open LLM Leaderboard"
+            }
+          },
+          {
+            "task": {
+              "type": "text-generation",
+              "name": "Text Generation"
+            },
+            "dataset": {
+              "name": "MMLU (5-Shot)",
+              "type": "cais/mmlu",
+              "config": "all",
+              "split": "test",
+              "args": {
+                "num_few_shot": 5
+              }
+            },
+            "metrics": [
+              {
+                "type": "acc",
+                "value": 64.7,
+                "name": "accuracy",
+                "verified": false
+              }
+            ],
+            "source": {
+              "url": "https://huggingface.co/spaces/HuggingFaceH4/open_llm_leaderboard?query=mlabonne/Beagle14-7B",
+              "name": "Open LLM Leaderboard"
+            }
+          },
+          {
+            "task": {
+              "type": "text-generation",
+              "name": "Text Generation"
+            },
+            "dataset": {
+              "name": "TruthfulQA (0-shot)",
+              "type": "truthful_qa",
+              "config": "multiple_choice",
+              "split": "validation",
+              "args": {
+                "num_few_shot": 0
+              }
+            },
+            "metrics": [
+              {
+                "type": "mc2",
+                "value": 68.88,
+                "verified": false
+              }
+            ],
+            "source": {
+              "url": "https://huggingface.co/spaces/HuggingFaceH4/open_llm_leaderboard?query=mlabonne/Beagle14-7B",
+              "name": "Open LLM Leaderboard"
+            }
+          },
+          {
+            "task": {
+              "type": "text-generation",
+              "name": "Text Generation"
+            },
+            "dataset": {
+              "name": "Winogrande (5-shot)",
+              "type": "winogrande",
+              "config": "winogrande_xl",
+              "split": "validation",
+              "args": {
+                "num_few_shot": 5
+              }
+            },
+            "metrics": [
+              {
+                "type": "acc",
+                "value": 82.64,
+                "name": "accuracy",
+                "verified": false
+              }
+            ],
+            "source": {
+              "url": "https://huggingface.co/spaces/HuggingFaceH4/open_llm_leaderboard?query=mlabonne/Beagle14-7B",
+              "name": "Open LLM Leaderboard"
+            }
+          },
+          {
+            "task": {
+              "type": "text-generation",
+              "name": "Text Generation"
+            },
+            "dataset": {
+              "name": "GSM8k (5-shot)",
+              "type": "gsm8k",
+              "config": "main",
+              "split": "test",
+              "args": {
+                "num_few_shot": 5
+              }
+            },
+            "metrics": [
+              {
+                "type": "acc",
+                "value": 71.42,
+                "name": "accuracy",
+                "verified": false
+              }
+            ],
+            "source": {
+              "url": "https://huggingface.co/spaces/HuggingFaceH4/open_llm_leaderboard?query=mlabonne/Beagle14-7B",
+              "name": "Open LLM Leaderboard"
+            }
+          }
+        ]
+      }
+    ],
+    "config": {
+      "architectures": [
+        "MistralForCausalLM"
+      ],
+      "model_type": "mistral",
+      "tokenizer_config": {
+        "bos_token": "<s>",
+        "eos_token": "</s>",
+        "pad_token": "</s>",
+        "unk_token": "<unk>",
+        "use_default_system_prompt": true
+      }
+    },
+    "cardData": {
+      "license": "cc-by-nc-4.0",
+      "tags": [
+        "merge",
+        "mergekit",
+        "lazymergekit",
+        "fblgit/UNA-TheBeagle-7b-v1",
+        "argilla/distilabeled-Marcoro14-7B-slerp"
+      ],
+      "base_model": [
+        "fblgit/UNA-TheBeagle-7b-v1",
+        "argilla/distilabeled-Marcoro14-7B-slerp"
+      ],
+      "model-index": [
+        {
+          "name": "Beagle14-7B",
+          "results": [
+            {
+              "task": {
+                "type": "text-generation",
+                "name": "Text Generation"
+              },
+              "dataset": {
+                "name": "AI2 Reasoning Challenge (25-Shot)",
+                "type": "ai2_arc",
+                "config": "ARC-Challenge",
+                "split": "test",
+                "args": {
+                  "num_few_shot": 25
+                }
+              },
+              "metrics": [
+                {
+                  "type": "acc_norm",
+                  "value": 72.95,
+                  "name": "normalized accuracy",
+                  "verified": false
+                }
+              ],
+              "source": {
+                "url": "https://huggingface.co/spaces/HuggingFaceH4/open_llm_leaderboard?query=mlabonne/Beagle14-7B",
+                "name": "Open LLM Leaderboard"
+              }
+            },
+            {
+              "task": {
+                "type": "text-generation",
+                "name": "Text Generation"
+              },
+              "dataset": {
+                "name": "HellaSwag (10-Shot)",
+                "type": "hellaswag",
+                "split": "validation",
+                "args": {
+                  "num_few_shot": 10
+                }
+              },
+              "metrics": [
+                {
+                  "type": "acc_norm",
+                  "value": 87.95,
+                  "name": "normalized accuracy",
+                  "verified": false
+                }
+              ],
+              "source": {
+                "url": "https://huggingface.co/spaces/HuggingFaceH4/open_llm_leaderboard?query=mlabonne/Beagle14-7B",
+                "name": "Open LLM Leaderboard"
+              }
+            },
+            {
+              "task": {
+                "type": "text-generation",
+                "name": "Text Generation"
+              },
+              "dataset": {
+                "name": "MMLU (5-Shot)",
+                "type": "cais/mmlu",
+                "config": "all",
+                "split": "test",
+                "args": {
+                  "num_few_shot": 5
+                }
+              },
+              "metrics": [
+                {
+                  "type": "acc",
+                  "value": 64.7,
+                  "name": "accuracy",
+                  "verified": false
+                }
+              ],
+              "source": {
+                "url": "https://huggingface.co/spaces/HuggingFaceH4/open_llm_leaderboard?query=mlabonne/Beagle14-7B",
+                "name": "Open LLM Leaderboard"
+              }
+            },
+            {
+              "task": {
+                "type": "text-generation",
+                "name": "Text Generation"
+              },
+              "dataset": {
+                "name": "TruthfulQA (0-shot)",
+                "type": "truthful_qa",
+                "config": "multiple_choice",
+                "split": "validation",
+                "args": {
+                  "num_few_shot": 0
+                }
+              },
+              "metrics": [
+                {
+                  "type": "mc2",
+                  "value": 68.88,
+                  "verified": false
+                }
+              ],
+              "source": {
+                "url": "https://huggingface.co/spaces/HuggingFaceH4/open_llm_leaderboard?query=mlabonne/Beagle14-7B",
+                "name": "Open LLM Leaderboard"
+              }
+            },
+            {
+              "task": {
+                "type": "text-generation",
+                "name": "Text Generation"
+              },
+              "dataset": {
+                "name": "Winogrande (5-shot)",
+                "type": "winogrande",
+                "config": "winogrande_xl",
+                "split": "validation",
+                "args": {
+                  "num_few_shot": 5
+                }
+              },
+              "metrics": [
+                {
+                  "type": "acc",
+                  "value": 82.64,
+                  "name": "accuracy",
+                  "verified": false
+                }
+              ],
+              "source": {
+                "url": "https://huggingface.co/spaces/HuggingFaceH4/open_llm_leaderboard?query=mlabonne/Beagle14-7B",
+                "name": "Open LLM Leaderboard"
+              }
+            },
+            {
+              "task": {
+                "type": "text-generation",
+                "name": "Text Generation"
+              },
+              "dataset": {
+                "name": "GSM8k (5-shot)",
+                "type": "gsm8k",
+                "config": "main",
+                "split": "test",
+                "args": {
+                  "num_few_shot": 5
+                }
+              },
+              "metrics": [
+                {
+                  "type": "acc",
+                  "value": 71.42,
+                  "name": "accuracy",
+                  "verified": false
+                }
+              ],
+              "source": {
+                "url": "https://huggingface.co/spaces/HuggingFaceH4/open_llm_leaderboard?query=mlabonne/Beagle14-7B",
+                "name": "Open LLM Leaderboard"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    "transformersInfo": {
+      "auto_model": "AutoModelForCausalLM",
+      "pipeline_tag": "text-generation",
+      "processor": "AutoTokenizer"
+    },
+    "siblings": [
+      {
+        "rfilename": ".gitattributes"
+      },
+      {
+        "rfilename": "README.md"
+      },
+      {
+        "rfilename": "config.json"
+      },
+      {
+        "rfilename": "mergekit_config.yml"
+      },
+      {
+        "rfilename": "model-00001-of-00002.safetensors"
+      },
+      {
+        "rfilename": "model-00002-of-00002.safetensors"
+      },
+      {
+        "rfilename": "model.safetensors.index.json"
+      },
+      {
+        "rfilename": "special_tokens_map.json"
+      },
+      {
+        "rfilename": "tokenizer.json"
+      },
+      {
+        "rfilename": "tokenizer.model"
+      },
+      {
+        "rfilename": "tokenizer_config.json"
+      }
+    ],
+    "spaces": [],
+    "createdAt": "2024-01-15T08:14:35.000Z",
+    "safetensors": {
+      "parameters": {
+        "BF16": 7241732096
+      },
+      "total": 7241732096
+    },
+    "usedStorage": 14483991483
+  },
+  "config": {
+    "_name_or_path": "fblgit/UNA-TheBeagle-7b-v1",
+    "architectures": [
+      "MistralForCausalLM"
+    ],
+    "attention_dropout": 0.0,
+    "bos_token_id": 1,
+    "eos_token_id": 2,
+    "hidden_act": "silu",
+    "hidden_size": 4096,
+    "initializer_range": 0.02,
+    "intermediate_size": 14336,
+    "max_position_embeddings": 32768,
+    "model_type": "mistral",
+    "num_attention_heads": 32,
+    "num_hidden_layers": 32,
+    "num_key_value_heads": 8,
+    "rms_norm_eps": 1e-05,
+    "rope_theta": 10000.0,
+    "sliding_window": 4096,
+    "tie_word_embeddings": false,
+    "torch_dtype": "bfloat16",
+    "transformers_version": "4.35.2",
+    "use_cache": false,
+    "vocab_size": 32000
+  }
+}
