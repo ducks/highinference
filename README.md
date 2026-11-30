@@ -22,7 +22,7 @@ cargo run --locked -- serve --bind 127.0.0.1:3067 --base-url http://127.0.0.1:30
 
 The first launch creates `var/highinference.sqlite` and applies migrations.
 Import is explicit: the server never invents seed data or downloads models at
-startup. The included 16 snapshots were captured from public Hugging Face APIs
+startup. The included 48 snapshots were captured from public Hugging Face APIs
 on November 30, 2026. No model weights are downloaded, loaded or executed.
 
 ## What works
