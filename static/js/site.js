@@ -22,3 +22,12 @@
     if (results) { const p = document.createElement('p'); p.setAttribute('role', 'alert'); p.textContent = 'Could not update the collection. Check your filters and try again.'; results.prepend(p); }
   });
 })();
+
+// Track production page loads only; HTMX filter swaps are not new page views.
+if (location.origin === 'https://highinference.dev') {
+  const analytics = document.createElement('script');
+  analytics.async = true;
+  analytics.src = 'https://stats.highinference.dev/count.js';
+  analytics.dataset.goatcounter = 'https://stats.highinference.dev/count';
+  document.head.appendChild(analytics);
+}

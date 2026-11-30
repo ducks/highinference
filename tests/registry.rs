@@ -213,7 +213,7 @@ async fn routes_filters_htmx_profile_api_and_escaping() {
         ingestion::import(&p, Path::new("data/snapshots"), &c)
             .await
             .unwrap(),
-        16
+        ingestion::ids(Path::new("data/curated.txt")).unwrap().len()
     );
     let app = web::router(web::App {
         pool: p,
@@ -267,10 +267,69 @@ async fn routes_filters_htmx_profile_api_and_escaping() {
     );
     let (_, body) = request(app, "/api/v1/models?class=distilled", false).await;
     let data: serde_json::Value = serde_json::from_str(&body).unwrap();
-    assert_eq!(data["total"], 3);
+    assert_eq!(data["total"], 8);
     assert!(
         data["data"][0]["classifications"][0]["classification"]
             .as_str()
             .is_some()
     );
+}
+
+#[test]
+fn reviewed_llama_pruning_and_distillation_are_not_independent_pretraining() {
+    let c = ingestion::curation(Path::new("data/curation.json")).unwrap();
+    let s = snapshot("meta-llama--Llama-3.2-1B-Instruct");
+    let m = ingestion::normalize(&s, c.get("meta-llama/Llama-3.2-1B-Instruct")).unwrap();
+    for expected in [
+        Classification::Pruned,
+        Classification::Distilled,
+        Classification::Adapted,
+    ] {
+        assert!(
+            m.classifications
+                .iter()
+                .any(|claim| claim.classification == expected)
+        );
+    }
+    assert!(
+        !m.classifications
+            .iter()
+            .any(|claim| claim.classification == Classification::Pretrained)
+    );
+    assert_eq!(
+        m.relationships
+            .iter()
+            .filter(|r| r.kind == RelationKind::DistilledFrom)
+            .count(),
+        2
+    );
+    assert!(
+        m.relationships
+            .iter()
+            .any(|r| r.kind == RelationKind::FineTunedFrom
+                && r.parent_repository == "meta-llama/Llama-3.2-1B")
+    );
+    assert!(
+        !m.relationships
+            .iter()
+            .any(|r| r.kind == RelationKind::PrunedFrom)
+    );
+}
+
+#[test]
+fn mixture_of_experts_is_not_evidence_of_weight_merging() {
+    let c = ingestion::curation(Path::new("data/curation.json")).unwrap();
+    let s = snapshot("mistralai--Mixtral-8x7B-v0.1");
+    let m = ingestion::normalize(&s, c.get("mistralai/Mixtral-8x7B-v0.1")).unwrap();
+    assert!(
+        m.classifications
+            .iter()
+            .any(|claim| claim.classification == Classification::Pretrained)
+    );
+    assert!(
+        !m.classifications
+            .iter()
+            .any(|claim| claim.classification == Classification::Merged)
+    );
+    assert!(m.relationships.is_empty());
 }

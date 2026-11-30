@@ -1,0 +1,156 @@
+{
+  "source_url": "https://huggingface.co/api/models/fblgit/UNA-TheBeagle-7b-v1",
+  "fetched_at": "2026-11-30T16:48:39.652813734+00:00",
+  "etag": "W/\"770-LsKW30E0KciO7DA7iJmXV5usZGw\"",
+  "metadata": {
+    "_id": "659dbebb0ce6bc9fbdf77096",
+    "author": "fblgit",
+    "cardData": {
+      "datasets": [
+        "jondurbin/bagel-v0.3"
+      ],
+      "library_name": "transformers",
+      "license": "cc-by-nc-nd-4.0",
+      "model-index": [
+        {
+          "name": "UNA-TheBeagle-7b-v1",
+          "results": []
+        }
+      ],
+      "tags": [
+        "generated_from_trainer"
+      ]
+    },
+    "config": {
+      "architectures": [
+        "MistralForCausalLM"
+      ],
+      "model_type": "mistral",
+      "tokenizer_config": {
+        "bos_token": "<s>",
+        "eos_token": "</s>",
+        "pad_token": "</s>",
+        "unk_token": "<unk>",
+        "use_default_system_prompt": true
+      }
+    },
+    "createdAt": "2024-01-09T21:46:35.000Z",
+    "disabled": false,
+    "downloads": 118,
+    "gated": false,
+    "id": "fblgit/UNA-TheBeagle-7b-v1",
+    "lastModified": "2024-01-10T22:14:00.000Z",
+    "library_name": "transformers",
+    "likes": 38,
+    "model-index": [
+      {
+        "name": "UNA-TheBeagle-7b-v1",
+        "results": []
+      }
+    ],
+    "modelId": "fblgit/UNA-TheBeagle-7b-v1",
+    "pipeline_tag": "text-generation",
+    "private": false,
+    "safetensors": {
+      "parameters": {
+        "BF16": 7241732096
+      },
+      "total": 7241732096
+    },
+    "sha": "866d3ee19f983728e21a624f8a27574960073f27",
+    "siblings": [
+      {
+        "rfilename": ".gitattributes"
+      },
+      {
+        "rfilename": "README.md"
+      },
+      {
+        "rfilename": "TheBeagle.png"
+      },
+      {
+        "rfilename": "config.json"
+      },
+      {
+        "rfilename": "model-00001-of-00002.safetensors"
+      },
+      {
+        "rfilename": "model-00002-of-00002.safetensors"
+      },
+      {
+        "rfilename": "model.safetensors.index.json"
+      },
+      {
+        "rfilename": "special_tokens_map.json"
+      },
+      {
+        "rfilename": "tokenizer.json"
+      },
+      {
+        "rfilename": "tokenizer.model"
+      },
+      {
+        "rfilename": "tokenizer_config.json"
+      }
+    ],
+    "spaces": [],
+    "tags": [
+      "transformers",
+      "safetensors",
+      "mistral",
+      "text-generation",
+      "generated_from_trainer",
+      "dataset:jondurbin/bagel-v0.3",
+      "license:cc-by-nc-nd-4.0",
+      "text-generation-inference",
+      "endpoints_compatible",
+      "region:us"
+    ],
+    "transformersInfo": {
+      "auto_model": "AutoModelForCausalLM",
+      "pipeline_tag": "text-generation",
+      "processor": "AutoTokenizer"
+    },
+    "usedStorage": 14485915941,
+    "widgetData": [
+      {
+        "text": "Hi, what can you help me with?"
+      },
+      {
+        "text": "What is 84 * 3 / 2?"
+      },
+      {
+        "text": "Tell me an interesting fact about the universe!"
+      },
+      {
+        "text": "Explain quantum computing in simple terms."
+      }
+    ]
+  },
+  "config": {
+    "architectures": [
+      "MistralForCausalLM"
+    ],
+    "attention_dropout": 0.0,
+    "bos_token_id": 1,
+    "eos_token_id": 2,
+    "hidden_act": "silu",
+    "hidden_size": 4096,
+    "initializer_range": 0.02,
+    "intermediate_size": 14336,
+    "max_position_embeddings": 32768,
+    "model_type": "mistral",
+    "num_attention_heads": 32,
+    "num_hidden_layers": 32,
+    "num_key_value_heads": 8,
+    "rms_norm_eps": 1e-05,
+    "rope_theta": 10000.0,
+    "sliding_window": 4096,
+    "tie_word_embeddings": false,
+    "torch_dtype": "bfloat16",
+    "transformers_version": "4.36.2",
+    "use_cache": false,
+    "vocab_size": 32000
+  },
+  "config_error": null
+}

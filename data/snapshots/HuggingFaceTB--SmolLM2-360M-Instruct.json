@@ -1,0 +1,318 @@
+{
+  "source_url": "https://huggingface.co/api/models/HuggingFaceTB/SmolLM2-360M-Instruct",
+  "fetched_at": "2026-11-30T16:48:35.527062540+00:00",
+  "etag": "W/\"183f-Z5wggfcWRDy3UWYq2pF0OCGVo0k\"",
+  "metadata": {
+    "_id": "6723890fa6699e634ce61483",
+    "author": "HuggingFaceTB",
+    "cardData": {
+      "base_model": [
+        "HuggingFaceTB/SmolLM2-360M"
+      ],
+      "language": [
+        "en"
+      ],
+      "library_name": "transformers",
+      "license": "apache-2.0",
+      "pipeline_tag": "text-generation",
+      "tags": [
+        "safetensors",
+        "onnx",
+        "transformers.js"
+      ]
+    },
+    "config": {
+      "architectures": [
+        "LlamaForCausalLM"
+      ],
+      "model_type": "llama",
+      "tokenizer_config": {
+        "bos_token": "<|im_start|>",
+        "chat_template": "{% for message in messages %}{% if loop.first and messages[0]['role'] != 'system' %}{{ '<|im_start|>system\nYou are a helpful AI assistant named SmolLM, trained by Hugging Face<|im_end|>\n' }}{% endif %}{{'<|im_start|>' + message['role'] + '\n' + message['content'] + '<|im_end|>' + '\n'}}{% endfor %}{% if add_generation_prompt %}{{ '<|im_start|>assistant\n' }}{% endif %}",
+        "eos_token": "<|im_end|>",
+        "pad_token": "<|im_end|>",
+        "unk_token": "<|endoftext|>"
+      }
+    },
+    "createdAt": "2024-10-31T13:41:35.000Z",
+    "disabled": false,
+    "downloads": 227803,
+    "gated": false,
+    "id": "HuggingFaceTB/SmolLM2-360M-Instruct",
+    "lastModified": "2025-09-22T20:44:35.000Z",
+    "library_name": "transformers",
+    "likes": 251,
+    "model-index": null,
+    "modelId": "HuggingFaceTB/SmolLM2-360M-Instruct",
+    "pipeline_tag": "text-generation",
+    "private": false,
+    "safetensors": {
+      "parameters": {
+        "BF16": 361821120
+      },
+      "total": 361821120
+    },
+    "sha": "a10cc1512eabd3dde888204e902eca88bddb4951",
+    "siblings": [
+      {
+        "rfilename": ".gitattributes"
+      },
+      {
+        "rfilename": "README.md"
+      },
+      {
+        "rfilename": "all_results.json"
+      },
+      {
+        "rfilename": "config.json"
+      },
+      {
+        "rfilename": "eval_results.json"
+      },
+      {
+        "rfilename": "generation_config.json"
+      },
+      {
+        "rfilename": "merges.txt"
+      },
+      {
+        "rfilename": "model.safetensors"
+      },
+      {
+        "rfilename": "onnx/model.onnx"
+      },
+      {
+        "rfilename": "onnx/model_bnb4.onnx"
+      },
+      {
+        "rfilename": "onnx/model_fp16.onnx"
+      },
+      {
+        "rfilename": "onnx/model_int8.onnx"
+      },
+      {
+        "rfilename": "onnx/model_q4.onnx"
+      },
+      {
+        "rfilename": "onnx/model_q4f16.onnx"
+      },
+      {
+        "rfilename": "onnx/model_quantized.onnx"
+      },
+      {
+        "rfilename": "onnx/model_uint8.onnx"
+      },
+      {
+        "rfilename": "runs/Oct31_09-01-58_ip-26-0-172-142/events.out.tfevents.1730365788.ip-26-0-172-142.451351.0"
+      },
+      {
+        "rfilename": "runs/Oct31_09-01-58_ip-26-0-172-142/events.out.tfevents.1730371773.ip-26-0-172-142.451351.1"
+      },
+      {
+        "rfilename": "runs/Oct31_09-19-57_ip-26-0-174-36/events.out.tfevents.1730366818.ip-26-0-174-36.3233632.0"
+      },
+      {
+        "rfilename": "runs/Oct31_09-20-43_ip-26-0-161-142/events.out.tfevents.1730366856.ip-26-0-161-142.1301887.0"
+      },
+      {
+        "rfilename": "special_tokens_map.json"
+      },
+      {
+        "rfilename": "tokenizer.json"
+      },
+      {
+        "rfilename": "tokenizer_config.json"
+      },
+      {
+        "rfilename": "train_results.json"
+      },
+      {
+        "rfilename": "trainer_state.json"
+      },
+      {
+        "rfilename": "training_args.bin"
+      },
+      {
+        "rfilename": "vocab.json"
+      }
+    ],
+    "spaces": [
+      "supaguyfrombloxels/SupaGemini",
+      "agents-course/decoding_visualizer",
+      "EuroEval/euroeval_leaderboard",
+      "AlekseyCalvin/SLM_Bistro",
+      "stanley-00/slm-testing",
+      "build-small-hackathon/HearthNet",
+      "nohypeai/watermarking-playground",
+      "david-thrower/basic-SmolLM2-chatbot",
+      "Shriharshan/Autism-RAG",
+      "pierrefdz/interactive-llm-wm",
+      "keeperballon/multi-llm",
+      "ICEFROG96/alzheimer-detection-classification",
+      "build-small-hackathon/HF-Agentic-Search-Live",
+      "Harley-ml/SmolLM2_Chat",
+      "bkhmsi/cognitive-reasoners",
+      "zrmarine/bayesbench-demo",
+      "annabelle-li/Music-Starter-Opera-Jazz",
+      "Shasidharyadavr/netweaver_sre",
+      "build-small-hackathon/site-intelligence-studio",
+      "Michaelj1/MedQA-BI",
+      "kgourgou/llm-decoders",
+      "davideuler/SmolLM2-chatbot",
+      "TheArchitectGod/Test",
+      "cognitive-reasoners/micro",
+      "NVarshaNayak/brainybot",
+      "viirii/glass_bridge",
+      "vikramronavrsc/self-evolving-trading-agent",
+      "flipova-app/flippa-ai",
+      "flint212/orchestraai-env",
+      "itsriley/ass",
+      "curetronics/Curetronics-Bot",
+      "build-small-hackathon/lifequest",
+      "build-small-hackathon/the-garden",
+      "build-small-hackathon/HearthNet-Nemotron",
+      "build-small-hackathon/body-debt",
+      "build-small-hackathon/HF-Agentic-Search",
+      "build-small-hackathon/World-Cup-2026-predicition",
+      "Biggygikaara/FounderAI",
+      "cy0307/ropedia-demos",
+      "dhirendra01/my-free-chatgpt",
+      "AlekseyCalvin/SLM_Bistro_Lab",
+      "bh-ab/Deepmind",
+      "prasadpatil25/memory-studio",
+      "Tamim3/Test",
+      "taramalvu/rag-hub-datasets",
+      "Shreyansh234/Projects",
+      "MaoShen/Moonshot_DeepResearch",
+      "Ts881188/Serverless-TextGen-Hub",
+      "bruktawit/gaia-agent-bruktawit",
+      "rajuptvs/HuggingFaceTB-SmolLM2-360M-Instruct",
+      "aryachakraborty/Voice_Assistant_smolLM2",
+      "martinmyburgh-com/basic-SmolLM2-chatbot",
+      "techindia2025/Qwen_medbot",
+      "Simonsbs/SimonGPT",
+      "RealAanetraVaidya/gpa-qwen-cpu",
+      "sudharsanan-susan/aisheets",
+      "mestvnvo/SmolLM2-API",
+      "david-thrower/job-application-optimizer",
+      "Duibonduil/Final_Assignment_Template3",
+      "Yousif22/email-auto-reply-system",
+      "Duibonduil/Final_Assignment_Template5",
+      "nfel/infherno",
+      "Jap198/BibleQASingleVerses",
+      "openml-io/decoding-visualizer",
+      "yarenty/Chat_tester",
+      "j-silv/autohdl",
+      "Kkanittha/Final_Assignment_Template",
+      "Jap198/BibleQA",
+      "AlibiAI/Alibi_AI",
+      "maheshsmc/D26-DPO-DEMO",
+      "maheshsmc/d26-dpo-g",
+      "intelligenxe/basic-RAG",
+      "ArchCoder/basic_app",
+      "YashwanthSai/my-iot-qa-system",
+      "Koromama/UOWM",
+      "Aditya-1301/SimpleRAGPipeline",
+      "Alovestocode/router-router-zero",
+      "angerami/transformer-weights",
+      "ncc01/ZeroGPU-LLM-Inference",
+      "nadaashraff/smollm2-360m-alpaca-chat",
+      "yasmineelqorashy/reddit-moderator-ui",
+      "dme5245/zolo.ai",
+      "YashwanthSai/VQA_IOT_RAG",
+      "ghosthets/Smllm2",
+      "ghosthets/nanoagent",
+      "GhostScientist/smollm2-360m-function-calling-chat",
+      "chrisvoncsefalvay/CRAG-demo",
+      "crittiksglobal/vertexelite-1",
+      "soukainafilali/Homework1",
+      "polats/ZeroGPU-LLM-Inference",
+      "tiltaf/vlm-demo",
+      "Jap198/BibleQARAG",
+      "Jap198/Bible-AI-RAG",
+      "aarav05/career-forecast-ai",
+      "Jazzk7/Intertechchatbotsmolai",
+      "boj-per/module6",
+      "atharv6f/flash-attention-explorer",
+      "VHRamirez/spanish-llm-benchmark",
+      "Mohit0708/Edge-Voice-Assistant",
+      "hkyaanchi/Unit_3_Agentic_RAG"
+    ],
+    "tags": [
+      "transformers",
+      "tensorboard",
+      "onnx",
+      "safetensors",
+      "llama",
+      "text-generation",
+      "transformers.js",
+      "conversational",
+      "en",
+      "arxiv:2502.02737",
+      "base_model:HuggingFaceTB/SmolLM2-360M",
+      "base_model:quantized:HuggingFaceTB/SmolLM2-360M",
+      "license:apache-2.0",
+      "text-generation-inference",
+      "endpoints_compatible",
+      "region:us"
+    ],
+    "transformersInfo": {
+      "auto_model": "AutoModelForCausalLM",
+      "pipeline_tag": "text-generation",
+      "processor": "AutoTokenizer"
+    },
+    "usedStorage": 11005788717,
+    "widgetData": [
+      {
+        "text": "Hi, what can you help me with?"
+      },
+      {
+        "text": "What is 84 * 3 / 2?"
+      },
+      {
+        "text": "Tell me an interesting fact about the universe!"
+      },
+      {
+        "text": "Explain quantum computing in simple terms."
+      }
+    ]
+  },
+  "config": {
+    "architectures": [
+      "LlamaForCausalLM"
+    ],
+    "attention_bias": false,
+    "attention_dropout": 0.0,
+    "bos_token_id": 1,
+    "eos_token_id": 2,
+    "hidden_act": "silu",
+    "hidden_size": 960,
+    "initializer_range": 0.02,
+    "intermediate_size": 2560,
+    "is_llama_config": true,
+    "max_position_embeddings": 8192,
+    "mlp_bias": false,
+    "model_type": "llama",
+    "num_attention_heads": 15,
+    "num_hidden_layers": 32,
+    "num_key_value_heads": 5,
+    "pad_token_id": 2,
+    "pretraining_tp": 1,
+    "rms_norm_eps": 1e-05,
+    "rope_interleaved": false,
+    "rope_scaling": null,
+    "rope_theta": 100000,
+    "tie_word_embeddings": true,
+    "torch_dtype": "bfloat16",
+    "transformers.js_config": {
+      "kv_cache_dtype": {
+        "fp16": "float16",
+        "q4f16": "float16"
+      }
+    },
+    "transformers_version": "4.42.3",
+    "use_cache": true,
+    "vocab_size": 49152
+  },
+  "config_error": null
+}

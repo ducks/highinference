@@ -20,3 +20,16 @@ Beagle14's noncommercial license is visible in the registry.
 
 Future sync writes observations to SQLite; it does not change these fixtures.
 To update the fixture set, deliberately capture and review new source snapshots.
+
+## Expanded collection
+
+The collection now includes 48 repositories across 15 publisher namespaces.
+The additional 32 cover Llama 3.2, Gemma 3, Qwen3, Mixtral, Phi-4, OLMo 2,
+Granite, TinyLlama, more SmolLM2 sizes, GGUF conversions and community ancestry.
+Gated config requests remain recorded as unavailable; no access token was used.
+
+The public Llama and Gemma HTML cards were reviewed where revision-pinned raw
+cards were gated. Those claims link to the public page instead of pretending a
+pinned card was inspected. Llama 3.2 pruning and distillation are distinguished
+from independent pretraining; teacher identities do not establish an exact pruned
+weight parent. A mixture-of-experts architecture does not establish a weight merge.
