@@ -23,11 +23,50 @@
   });
 })();
 
-// Track production page loads only; HTMX filter swaps are not new page views.
+// Track production pages and completed directory updates, including active filters.
 if (location.origin === 'https://highinference.dev') {
+  function analyticsPath() {
+    const query = new URLSearchParams(location.search);
+    // Empty controls and the default sort describe the same results as /strains.
+    for (const [key, value] of [...query]) {
+      if (!value || (key === 'sort' && value === 'name')) query.delete(key);
+    }
+    query.sort();
+    const search = query.toString();
+    return location.pathname + (search ? '?' + search : '');
+  }
+
+  let lastPath = analyticsPath();
+  const pending = [];
+  // Override the canonical URL so direct visits retain their search/filter query.
+  window.goatcounter = { path: lastPath };
+  function count(path) {
+    if (typeof window.goatcounter?.count === 'function') {
+      window.goatcounter.count({ path, title: document.title });
+    } else {
+      pending.push(path);
+    }
+  }
+  document.addEventListener('htmx:afterSwap', (event) => {
+    if (event.detail.target?.id !== 'results' || location.pathname !== '/strains') return;
+    const path = analyticsPath();
+    if (path === lastPath) return;
+    lastPath = path;
+    count(path);
+  });
+  document.addEventListener('htmx:historyRestore', () => {
+    const path = analyticsPath();
+    if (path === lastPath) return;
+    lastPath = path;
+    count(path);
+  });
+
   const analytics = document.createElement('script');
   analytics.async = true;
   analytics.src = 'https://stats.highinference.dev/count.js';
   analytics.dataset.goatcounter = 'https://stats.highinference.dev/count';
+  analytics.addEventListener('load', () => {
+    for (const path of pending.splice(0)) count(path);
+  });
   document.head.appendChild(analytics);
 }
