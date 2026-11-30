@@ -8,7 +8,7 @@
     packages = each (system: let pkgs = import nixpkgs { inherit system; }; in {
       default = pkgs.rustPlatform.buildRustPackage {
         pname = "highinference";
-        version = "20261130.0.0";
+        version = "20261130.0.2";
         src = pkgs.lib.cleanSourceWith {
           src = ./.;
           filter = path: type:

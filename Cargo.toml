@@ -1,6 +1,6 @@
 [package]
 name = "highinference"
-version = "20261130.0.0"
+version = "20261130.0.2"
 edition = "2024"
 license = "MIT"
 description = "An open-weight model field guide. Find your strain."

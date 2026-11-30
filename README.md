@@ -108,6 +108,5 @@ searches and filter/sort changes count as page views with their query parameters
 typing waits 400 ms, repeated submissions of the same results URL are deduplicated,
 and failed requests are not counted. Back/Forward restores count the restored URL.
 Local previews do not load analytics. Run `node tests/js/analytics.mjs` to check this
-behavior. Release `v20261130.0.2` contains this static asset update; the Rust binary
-remains version 20261130.0.0. Deployment uses the pinned release in `pond-nix` via
+behavior. Release `v20261130.0.2` versions the Rust binary and static assets together. Deployment uses the pinned release in `pond-nix` via
 `make deploy`; the preceding `v20261130.0.1` artifact remains available for rollback.
