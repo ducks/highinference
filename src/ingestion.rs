@@ -65,7 +65,7 @@ impl HuggingFace {
                 .build()?,
         })
     }
-    async fn get(&self, url: &str, etag: Option<&str>) -> Result<reqwest::Response> {
+    pub(crate) async fn get(&self, url: &str, etag: Option<&str>) -> Result<reqwest::Response> {
         for attempt in 0..4 {
             let mut request = self.client.get(url);
             if let Some(e) = etag {
@@ -102,7 +102,7 @@ impl HuggingFace {
         unreachable!()
     }
 }
-async fn bounded_json(mut response: reqwest::Response) -> Result<Value> {
+pub(crate) async fn bounded_json(mut response: reqwest::Response) -> Result<Value> {
     let mut body = Vec::new();
     while let Some(chunk) = response.chunk().await? {
         ensure!(

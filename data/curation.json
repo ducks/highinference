@@ -692,5 +692,805 @@
         "kind": "fine_tuned_from"
       }
     ]
+  },
+  "mesutfelat/mesutfelat-Bilge-9B-base-MLX-bf16": {
+    "classes": [
+      "redistributed"
+    ],
+    "description": "A community BF16 MLX conversion of Bilge-9B-base for Apple Silicon. The publisher reports preserving the original weight values.",
+    "editorial_note": "The Bilge Community License includes additional terms. This is a community conversion, not an official Bilge release.",
+    "source": "https://huggingface.co/mesutfelat/mesutfelat-Bilge-9B-base-MLX-bf16/blob/8c69accb7981e8fb1d20598ac3e0d562c91905c0/README.md",
+    "evidence": "The card identifies BILGEM-AI/Bilge-9B-base and describes a BF16 MLX conversion without changing weight values.",
+    "edges": [
+      {
+        "parent": "BILGEM-AI/Bilge-9B-base",
+        "kind": "redistributed_from"
+      }
+    ]
+  },
+  "mesutfelat/mesutfelat-Bilge-9B-base-MLX-4bit-head-bf16": {
+    "classes": [
+      "quantized"
+    ],
+    "description": "A community MLX quantization of Bilge-9B-base, published as the 4bit-head-bf16 variant. Precision can differ between transformer projections, embeddings and the output head.",
+    "editorial_note": "The Bilge Community License includes additional terms. This is a community conversion, not an official Bilge release.",
+    "source": "https://huggingface.co/mesutfelat/mesutfelat-Bilge-9B-base-MLX-4bit-head-bf16/blob/98c3619c4428858c2d3b6ceb80cf396c95735d65/README.md",
+    "evidence": "The card identifies the Bilge source revision and documents per-component quantization in Changes from the source; structured metadata declares quantized ancestry.",
+    "edges": [
+      {
+        "parent": "BILGEM-AI/Bilge-9B-base",
+        "kind": "quantized_from"
+      }
+    ]
+  },
+  "mesutfelat/mesutfelat-Bilge-9B-base-MLX-6bit": {
+    "classes": [
+      "quantized"
+    ],
+    "description": "A community MLX quantization of Bilge-9B-base, published as the 6bit variant. Precision can differ between transformer projections, embeddings and the output head.",
+    "editorial_note": "The Bilge Community License includes additional terms. This is a community conversion, not an official Bilge release.",
+    "source": "https://huggingface.co/mesutfelat/mesutfelat-Bilge-9B-base-MLX-6bit/blob/f921a573af4d16e1b6579ba1218ae593f993ebcb/README.md",
+    "evidence": "The card identifies the Bilge source revision and documents per-component quantization in Changes from the source; structured metadata declares quantized ancestry.",
+    "edges": [
+      {
+        "parent": "BILGEM-AI/Bilge-9B-base",
+        "kind": "quantized_from"
+      }
+    ]
+  },
+  "mesutfelat/mesutfelat-Bilge-9B-base-MLX-5bit": {
+    "classes": [
+      "quantized"
+    ],
+    "description": "A community MLX quantization of Bilge-9B-base, published as the 5bit variant. Precision can differ between transformer projections, embeddings and the output head.",
+    "editorial_note": "The Bilge Community License includes additional terms. This is a community conversion, not an official Bilge release.",
+    "source": "https://huggingface.co/mesutfelat/mesutfelat-Bilge-9B-base-MLX-5bit/blob/5b0561f7d0d9e8fb0cdf5092f56cc8ea958bf7cd/README.md",
+    "evidence": "The card identifies the Bilge source revision and documents per-component quantization in Changes from the source; structured metadata declares quantized ancestry.",
+    "edges": [
+      {
+        "parent": "BILGEM-AI/Bilge-9B-base",
+        "kind": "quantized_from"
+      }
+    ]
+  },
+  "mesutfelat/mesutfelat-Bilge-9B-base-MLX-4bit": {
+    "classes": [
+      "quantized"
+    ],
+    "description": "A community MLX quantization of Bilge-9B-base, published as the 4bit variant. Precision can differ between transformer projections, embeddings and the output head.",
+    "editorial_note": "The Bilge Community License includes additional terms. This is a community conversion, not an official Bilge release.",
+    "source": "https://huggingface.co/mesutfelat/mesutfelat-Bilge-9B-base-MLX-4bit/blob/ee4c4e7f9a7a665a263babf0948bcbf38534e988/README.md",
+    "evidence": "The card identifies the Bilge source revision and documents per-component quantization in Changes from the source; structured metadata declares quantized ancestry.",
+    "edges": [
+      {
+        "parent": "BILGEM-AI/Bilge-9B-base",
+        "kind": "quantized_from"
+      }
+    ]
+  },
+  "mesutfelat/mesutfelat-Bilge-9B-base-MLX-8bit": {
+    "classes": [
+      "quantized"
+    ],
+    "description": "A community MLX quantization of Bilge-9B-base, published as the 8bit variant. Precision can differ between transformer projections, embeddings and the output head.",
+    "editorial_note": "The Bilge Community License includes additional terms. This is a community conversion, not an official Bilge release.",
+    "source": "https://huggingface.co/mesutfelat/mesutfelat-Bilge-9B-base-MLX-8bit/blob/964b421f4f7ad0614533cdca4cee8f8e69f83308/README.md",
+    "evidence": "The card identifies the Bilge source revision and documents per-component quantization in Changes from the source; structured metadata declares quantized ancestry.",
+    "edges": [
+      {
+        "parent": "BILGEM-AI/Bilge-9B-base",
+        "kind": "quantized_from"
+      }
+    ]
+  },
+  "mesutfelat/mesutfelat-Bilge-9B-base-MLX-4bit-head-8bit": {
+    "classes": [
+      "quantized"
+    ],
+    "description": "A community MLX quantization of Bilge-9B-base, published as the 4bit-head-8bit variant. Precision can differ between transformer projections, embeddings and the output head.",
+    "editorial_note": "The Bilge Community License includes additional terms. This is a community conversion, not an official Bilge release.",
+    "source": "https://huggingface.co/mesutfelat/mesutfelat-Bilge-9B-base-MLX-4bit-head-8bit/blob/3dfe3715bedf1e7a9455e181d5e551083ba473bd/README.md",
+    "evidence": "The card identifies the Bilge source revision and documents per-component quantization in Changes from the source; structured metadata declares quantized ancestry.",
+    "edges": [
+      {
+        "parent": "BILGEM-AI/Bilge-9B-base",
+        "kind": "quantized_from"
+      }
+    ]
+  },
+  "mesutfelat/mesutfelat-Bilge-9B-base-MLX-4bit-mixed": {
+    "classes": [
+      "quantized"
+    ],
+    "description": "A community MLX quantization of Bilge-9B-base, published as the 4bit-mixed variant. Precision can differ between transformer projections, embeddings and the output head.",
+    "editorial_note": "The Bilge Community License includes additional terms. This is a community conversion, not an official Bilge release.",
+    "source": "https://huggingface.co/mesutfelat/mesutfelat-Bilge-9B-base-MLX-4bit-mixed/blob/5da7fd981d05ed8e40a949f6aed6602087975ead/README.md",
+    "evidence": "The card identifies the Bilge source revision and documents per-component quantization in Changes from the source; structured metadata declares quantized ancestry.",
+    "edges": [
+      {
+        "parent": "BILGEM-AI/Bilge-9B-base",
+        "kind": "quantized_from"
+      }
+    ]
+  },
+  "Animateus/gemma-4-E4B-pl-en-GGUF": {
+    "classes": [
+      "pruned",
+      "quantized"
+    ],
+    "description": "A community GGUF conversion of google/gemma-4-E4B, with vocabulary and embedding rows trimmed for Polish and English (British and American), followed by Q6_K quantization.",
+    "editorial_note": "Vocabulary pruning and quantization are separate transformations. Publisher measurements are not independent validation; consult the upstream and repository license terms.",
+    "source": "https://huggingface.co/Animateus/gemma-4-E4B-pl-en-GGUF/blob/b0c50196de8ba797bda5ffbfbb85e0df22af1c40/README.md",
+    "evidence": "The card identifies the upstream checkpoint, describes removing token-embedding rows and tokenizer entries, and documents conversion, trimming and Q6_K quantization.",
+    "edges": [
+      {
+        "parent": "google/gemma-4-E4B",
+        "kind": "pruned_from"
+      },
+      {
+        "parent": "google/gemma-4-E4B",
+        "kind": "quantized_from"
+      }
+    ]
+  },
+  "Animateus/gemma-4-E4B-en-GB-GGUF": {
+    "classes": [
+      "pruned",
+      "quantized"
+    ],
+    "description": "A community GGUF conversion of google/gemma-4-E4B, with vocabulary and embedding rows trimmed for British English, followed by Q6_K quantization.",
+    "editorial_note": "Vocabulary pruning and quantization are separate transformations. Publisher measurements are not independent validation; consult the upstream and repository license terms.",
+    "source": "https://huggingface.co/Animateus/gemma-4-E4B-en-GB-GGUF/blob/b729470e83f0f6cf46ddac5f3bdc2e2db53d8b82/README.md",
+    "evidence": "The card identifies the upstream checkpoint, describes removing token-embedding rows and tokenizer entries, and documents conversion, trimming and Q6_K quantization.",
+    "edges": [
+      {
+        "parent": "google/gemma-4-E4B",
+        "kind": "pruned_from"
+      },
+      {
+        "parent": "google/gemma-4-E4B",
+        "kind": "quantized_from"
+      }
+    ]
+  },
+  "Animateus/gemma-3-1b-pt-pl-cs-en-GGUF": {
+    "classes": [
+      "pruned",
+      "quantized"
+    ],
+    "description": "A community GGUF conversion of google/gemma-3-1b-pt, with vocabulary and embedding rows trimmed for Polish, Czech and English (British and American), followed by Q6_K quantization.",
+    "editorial_note": "Vocabulary pruning and quantization are separate transformations. Publisher measurements are not independent validation; consult the upstream and repository license terms.",
+    "source": "https://huggingface.co/Animateus/gemma-3-1b-pt-pl-cs-en-GGUF/blob/b0b0eeddf764da9ba0fb797dfbaa4b7d1f5650c1/README.md",
+    "evidence": "The card identifies the upstream checkpoint, describes removing token-embedding rows and tokenizer entries, and documents conversion, trimming and Q6_K quantization.",
+    "edges": [
+      {
+        "parent": "google/gemma-3-1b-pt",
+        "kind": "pruned_from"
+      },
+      {
+        "parent": "google/gemma-3-1b-pt",
+        "kind": "quantized_from"
+      }
+    ]
+  },
+  "Animateus/gemma-4-E4B-en-US-GGUF": {
+    "classes": [
+      "pruned",
+      "quantized"
+    ],
+    "description": "A community GGUF conversion of google/gemma-4-E4B, with vocabulary and embedding rows trimmed for American English, followed by Q6_K quantization.",
+    "editorial_note": "Vocabulary pruning and quantization are separate transformations. Publisher measurements are not independent validation; consult the upstream and repository license terms.",
+    "source": "https://huggingface.co/Animateus/gemma-4-E4B-en-US-GGUF/blob/22a6e1b388ce1647dfa7d50122858456d50351cf/README.md",
+    "evidence": "The card identifies the upstream checkpoint, describes removing token-embedding rows and tokenizer entries, and documents conversion, trimming and Q6_K quantization.",
+    "edges": [
+      {
+        "parent": "google/gemma-4-E4B",
+        "kind": "pruned_from"
+      },
+      {
+        "parent": "google/gemma-4-E4B",
+        "kind": "quantized_from"
+      }
+    ]
+  },
+  "Animateus/gemma-3-1b-pt-en-de-fr-es-it-pt-nl-GGUF": {
+    "classes": [
+      "pruned",
+      "quantized"
+    ],
+    "description": "A community GGUF conversion of google/gemma-3-1b-pt, with vocabulary and embedding rows trimmed for German, French, Spanish, Italian, Portuguese, Dutch and American English, followed by Q6_K quantization.",
+    "editorial_note": "Vocabulary pruning and quantization are separate transformations. Publisher measurements are not independent validation; consult the upstream and repository license terms.",
+    "source": "https://huggingface.co/Animateus/gemma-3-1b-pt-en-de-fr-es-it-pt-nl-GGUF/blob/d06937cff76f776c2f5e79cf4c270fff65353fce/README.md",
+    "evidence": "The card identifies the upstream checkpoint, describes removing token-embedding rows and tokenizer entries, and documents conversion, trimming and Q6_K quantization.",
+    "edges": [
+      {
+        "parent": "google/gemma-3-1b-pt",
+        "kind": "pruned_from"
+      },
+      {
+        "parent": "google/gemma-3-1b-pt",
+        "kind": "quantized_from"
+      }
+    ]
+  },
+  "DuoNeural/Nanbeige4.3-3B-Aegis-SecOps-GGUF": {
+    "classes": [
+      "adapted",
+      "quantized"
+    ],
+    "description": "GGUF builds of the Aegis-SecOps fine-tune, spanning BF16 and several quantized precisions. The repository is a collection of artifacts, not a single precision.",
+    "editorial_note": "The developer marks this as a preview. Listed benchmarks and deployment claims have not been independently reproduced.",
+    "source": "https://huggingface.co/DuoNeural/Nanbeige4.3-3B-Aegis-SecOps-GGUF/blob/9620b0fd9111c15a44b2ca5315d992684b3f1229/README.md",
+    "evidence": "The preview card identifies Nanbeige/Nanbeige4.3-3B as the base and documents LoRA training and the published artifacts. The GGUF card links the BF16 source repository and lists its conversion and quantized builds.",
+    "edges": [
+      {
+        "parent": "Nanbeige/Nanbeige4.3-3B",
+        "kind": "fine_tuned_from"
+      },
+      {
+        "parent": "DuoNeural/Nanbeige4.3-3B-Aegis-SecOps",
+        "kind": "quantized_from"
+      }
+    ]
+  },
+  "DuoNeural/Nanbeige4.3-3B-Aegis-SecOps": {
+    "classes": [
+      "adapted"
+    ],
+    "description": "An experimental LoRA fine-tune of Nanbeige4.3-3B for defensive security, incident analysis and system administration. The repository includes BF16 weights and the adapter.",
+    "editorial_note": "The developer marks this as a preview. Listed benchmarks and deployment claims have not been independently reproduced.",
+    "source": "https://huggingface.co/DuoNeural/Nanbeige4.3-3B-Aegis-SecOps/blob/e6d196091bc7929d8b2096c3e38e63475ace6639/README.md",
+    "evidence": "The preview card identifies Nanbeige/Nanbeige4.3-3B as the base and documents LoRA training and the published artifacts.",
+    "edges": [
+      {
+        "parent": "Nanbeige/Nanbeige4.3-3B",
+        "kind": "fine_tuned_from"
+      }
+    ]
+  },
+  "WASP84/Qwen3-8B-GGUF": {
+    "classes": [
+      "quantized"
+    ],
+    "description": "A community repository of Qwen3-8B GGUF quantizations. The card and file listing identify several precisions rather than one universal model size.",
+    "editorial_note": "Source-reviewed developer claims; performance and hardware requirements have not been independently tested.",
+    "source": "https://huggingface.co/WASP84/Qwen3-8B-GGUF/blob/a860bd3abdf15abfa7760b66e6b77a41e100a47a/README.md",
+    "evidence": "The card declares Qwen/Qwen3-8B as its base and lists Q4_K_M, Q5_0, Q5_K_M, Q6_K and Q8_0 quantizations.",
+    "edges": [
+      {
+        "parent": "Qwen/Qwen3-8B",
+        "kind": "quantized_from"
+      }
+    ]
+  },
+  "Animateus/gemma-3-1b-pt-nl-fr-en-GGUF": {
+    "classes": [
+      "pruned",
+      "quantized"
+    ],
+    "description": "A community GGUF conversion of google/gemma-3-1b-pt, with vocabulary and embedding rows trimmed for Dutch, French and American English, followed by Q6_K quantization.",
+    "editorial_note": "Vocabulary pruning and quantization are separate transformations. Publisher measurements are not independent validation; consult the upstream and repository license terms.",
+    "source": "https://huggingface.co/Animateus/gemma-3-1b-pt-nl-fr-en-GGUF/blob/66a1890669823f65e54a66e707e4f72893172561/README.md",
+    "evidence": "The card identifies the upstream checkpoint, describes removing token-embedding rows and tokenizer entries, and documents conversion, trimming and Q6_K quantization.",
+    "edges": [
+      {
+        "parent": "google/gemma-3-1b-pt",
+        "kind": "pruned_from"
+      },
+      {
+        "parent": "google/gemma-3-1b-pt",
+        "kind": "quantized_from"
+      }
+    ]
+  },
+  "Animateus/gemma-3-1b-pt-de-fr-it-en-GGUF": {
+    "classes": [
+      "pruned",
+      "quantized"
+    ],
+    "description": "A community GGUF conversion of google/gemma-3-1b-pt, with vocabulary and embedding rows trimmed for German, French, Italian and American English, followed by Q6_K quantization.",
+    "editorial_note": "Vocabulary pruning and quantization are separate transformations. Publisher measurements are not independent validation; consult the upstream and repository license terms.",
+    "source": "https://huggingface.co/Animateus/gemma-3-1b-pt-de-fr-it-en-GGUF/blob/886e244497b835fbd1ba81b5105299fd4db2e666/README.md",
+    "evidence": "The card identifies the upstream checkpoint, describes removing token-embedding rows and tokenizer entries, and documents conversion, trimming and Q6_K quantization.",
+    "edges": [
+      {
+        "parent": "google/gemma-3-1b-pt",
+        "kind": "pruned_from"
+      },
+      {
+        "parent": "google/gemma-3-1b-pt",
+        "kind": "quantized_from"
+      }
+    ]
+  },
+  "Animateus/gemma-3-1b-pt-es-pt-en-GGUF": {
+    "classes": [
+      "pruned",
+      "quantized"
+    ],
+    "description": "A community GGUF conversion of google/gemma-3-1b-pt, with vocabulary and embedding rows trimmed for Spanish, Portuguese and American English, followed by Q6_K quantization.",
+    "editorial_note": "Vocabulary pruning and quantization are separate transformations. Publisher measurements are not independent validation; consult the upstream and repository license terms.",
+    "source": "https://huggingface.co/Animateus/gemma-3-1b-pt-es-pt-en-GGUF/blob/75b089b16e92352833f52ab32bf03e66494b7406/README.md",
+    "evidence": "The card identifies the upstream checkpoint, describes removing token-embedding rows and tokenizer entries, and documents conversion, trimming and Q6_K quantization.",
+    "edges": [
+      {
+        "parent": "google/gemma-3-1b-pt",
+        "kind": "pruned_from"
+      },
+      {
+        "parent": "google/gemma-3-1b-pt",
+        "kind": "quantized_from"
+      }
+    ]
+  },
+  "ytfsic/LFM3-1.7B-Hindsight-Unified-v2-MLX-8bit": {
+    "classes": [
+      "quantized"
+    ],
+    "description": "The MLX-8bit conversion of Hindsight Unified v2, a community LFM3 fine-tune for agent-memory tasks. The source checkpoint is linked separately.",
+    "editorial_note": "The LFM Open License v1.0 applies. Task evaluations are publisher reports, not independent validation.",
+    "source": "https://huggingface.co/ytfsic/LFM3-1.7B-Hindsight-Unified-v2-MLX-8bit/blob/d67de8c60c0f93a895c255c74cc75fd726a3db53/README.md",
+    "evidence": "Structured metadata explicitly declares quantized ancestry from the Hindsight Unified v2 checkpoint; the card describes the available conversion formats.",
+    "edges": [
+      {
+        "parent": "ytfsic/LFM3-1.7B-Hindsight-Unified-v2",
+        "kind": "quantized_from"
+      }
+    ]
+  },
+  "Animateus/gemma-3-1b-pt-sv-da-nb-en-GGUF": {
+    "classes": [
+      "pruned",
+      "quantized"
+    ],
+    "description": "A community GGUF conversion of google/gemma-3-1b-pt, with vocabulary and embedding rows trimmed for Swedish, Danish, Norwegian Bokmål and American English, followed by Q6_K quantization.",
+    "editorial_note": "Vocabulary pruning and quantization are separate transformations. Publisher measurements are not independent validation; consult the upstream and repository license terms.",
+    "source": "https://huggingface.co/Animateus/gemma-3-1b-pt-sv-da-nb-en-GGUF/blob/1d054885bbf5a0a5b769b008a99e06563e6d9054/README.md",
+    "evidence": "The card identifies the upstream checkpoint, describes removing token-embedding rows and tokenizer entries, and documents conversion, trimming and Q6_K quantization.",
+    "edges": [
+      {
+        "parent": "google/gemma-3-1b-pt",
+        "kind": "pruned_from"
+      },
+      {
+        "parent": "google/gemma-3-1b-pt",
+        "kind": "quantized_from"
+      }
+    ]
+  },
+  "Animateus/gemma-3-1b-pt-zh-en-GGUF": {
+    "classes": [
+      "pruned",
+      "quantized"
+    ],
+    "description": "A community GGUF conversion of google/gemma-3-1b-pt, with vocabulary and embedding rows trimmed for Chinese and American English, followed by Q6_K quantization.",
+    "editorial_note": "Vocabulary pruning and quantization are separate transformations. Publisher measurements are not independent validation; consult the upstream and repository license terms.",
+    "source": "https://huggingface.co/Animateus/gemma-3-1b-pt-zh-en-GGUF/blob/a9d17461d08155bc61920fde5b99993f11080b5c/README.md",
+    "evidence": "The card identifies the upstream checkpoint, describes removing token-embedding rows and tokenizer entries, and documents conversion, trimming and Q6_K quantization.",
+    "edges": [
+      {
+        "parent": "google/gemma-3-1b-pt",
+        "kind": "pruned_from"
+      },
+      {
+        "parent": "google/gemma-3-1b-pt",
+        "kind": "quantized_from"
+      }
+    ]
+  },
+  "ytfsic/LFM3-1.7B-Hindsight-Unified-v2-MLX-6bit-mixed": {
+    "classes": [
+      "quantized"
+    ],
+    "description": "The MLX-6bit-mixed conversion of Hindsight Unified v2, a community LFM3 fine-tune for agent-memory tasks. The source checkpoint is linked separately.",
+    "editorial_note": "The LFM Open License v1.0 applies. Task evaluations are publisher reports, not independent validation.",
+    "source": "https://huggingface.co/ytfsic/LFM3-1.7B-Hindsight-Unified-v2-MLX-6bit-mixed/blob/1ee554842b17f2c22b906fec8d19c0055f9aa117/README.md",
+    "evidence": "Structured metadata explicitly declares quantized ancestry from the Hindsight Unified v2 checkpoint; the card describes the available conversion formats.",
+    "edges": [
+      {
+        "parent": "ytfsic/LFM3-1.7B-Hindsight-Unified-v2",
+        "kind": "quantized_from"
+      }
+    ]
+  },
+  "Animateus/gemma-3-1b-pt-vi-en-GGUF": {
+    "classes": [
+      "pruned",
+      "quantized"
+    ],
+    "description": "A community GGUF conversion of google/gemma-3-1b-pt, with vocabulary and embedding rows trimmed for Vietnamese and American English, followed by Q6_K quantization.",
+    "editorial_note": "Vocabulary pruning and quantization are separate transformations. Publisher measurements are not independent validation; consult the upstream and repository license terms.",
+    "source": "https://huggingface.co/Animateus/gemma-3-1b-pt-vi-en-GGUF/blob/dda677ca9f4faf5b5ba53e56199587fd021a6dfa/README.md",
+    "evidence": "The card identifies the upstream checkpoint, describes removing token-embedding rows and tokenizer entries, and documents conversion, trimming and Q6_K quantization.",
+    "edges": [
+      {
+        "parent": "google/gemma-3-1b-pt",
+        "kind": "pruned_from"
+      },
+      {
+        "parent": "google/gemma-3-1b-pt",
+        "kind": "quantized_from"
+      }
+    ]
+  },
+  "Animateus/gemma-3-1b-pt-ru-en-GGUF": {
+    "classes": [
+      "pruned",
+      "quantized"
+    ],
+    "description": "A community GGUF conversion of google/gemma-3-1b-pt, with vocabulary and embedding rows trimmed for Russian and American English, followed by Q6_K quantization.",
+    "editorial_note": "Vocabulary pruning and quantization are separate transformations. Publisher measurements are not independent validation; consult the upstream and repository license terms.",
+    "source": "https://huggingface.co/Animateus/gemma-3-1b-pt-ru-en-GGUF/blob/8475bda719a4b57e97eaca01fd29ba0a65e8e6dd/README.md",
+    "evidence": "The card identifies the upstream checkpoint, describes removing token-embedding rows and tokenizer entries, and documents conversion, trimming and Q6_K quantization.",
+    "edges": [
+      {
+        "parent": "google/gemma-3-1b-pt",
+        "kind": "pruned_from"
+      },
+      {
+        "parent": "google/gemma-3-1b-pt",
+        "kind": "quantized_from"
+      }
+    ]
+  },
+  "Animateus/gemma-3-1b-pt-tr-en-GGUF": {
+    "classes": [
+      "pruned",
+      "quantized"
+    ],
+    "description": "A community GGUF conversion of google/gemma-3-1b-pt, with vocabulary and embedding rows trimmed for Turkish and American English, followed by Q6_K quantization.",
+    "editorial_note": "Vocabulary pruning and quantization are separate transformations. Publisher measurements are not independent validation; consult the upstream and repository license terms.",
+    "source": "https://huggingface.co/Animateus/gemma-3-1b-pt-tr-en-GGUF/blob/97ad87ddd903261f2df2699e776344cb99cb6c24/README.md",
+    "evidence": "The card identifies the upstream checkpoint, describes removing token-embedding rows and tokenizer entries, and documents conversion, trimming and Q6_K quantization.",
+    "edges": [
+      {
+        "parent": "google/gemma-3-1b-pt",
+        "kind": "pruned_from"
+      },
+      {
+        "parent": "google/gemma-3-1b-pt",
+        "kind": "quantized_from"
+      }
+    ]
+  },
+  "Animateus/gemma-3-1b-pt-hu-en-GGUF": {
+    "classes": [
+      "pruned",
+      "quantized"
+    ],
+    "description": "A community GGUF conversion of google/gemma-3-1b-pt, with vocabulary and embedding rows trimmed for Hungarian and American English, followed by Q6_K quantization.",
+    "editorial_note": "Vocabulary pruning and quantization are separate transformations. Publisher measurements are not independent validation; consult the upstream and repository license terms.",
+    "source": "https://huggingface.co/Animateus/gemma-3-1b-pt-hu-en-GGUF/blob/b44dbe210852b2d275d46a54b870f0781e51391d/README.md",
+    "evidence": "The card identifies the upstream checkpoint, describes removing token-embedding rows and tokenizer entries, and documents conversion, trimming and Q6_K quantization.",
+    "edges": [
+      {
+        "parent": "google/gemma-3-1b-pt",
+        "kind": "pruned_from"
+      },
+      {
+        "parent": "google/gemma-3-1b-pt",
+        "kind": "quantized_from"
+      }
+    ]
+  },
+  "ytfsic/LFM3-1.7B-Hindsight-Unified-v2": {
+    "classes": [
+      "adapted"
+    ],
+    "description": "A community fine-tune of LiquidAI/LFM3-1.7B for English and Portuguese agent-memory tasks, including extraction and synthesis, published as BF16 Safetensors.",
+    "editorial_note": "The LFM Open License v1.0 applies. Task evaluations are publisher reports, not independent validation.",
+    "source": "https://huggingface.co/ytfsic/LFM3-1.7B-Hindsight-Unified-v2/blob/f5e955b51f3f43802c3dc94b6541d73312c6cdc6/README.md",
+    "evidence": "The card and structured metadata name LiquidAI/LFM3-1.7B and describe fine-tuning selected weight matrices on synthetic Hindsight tasks.",
+    "edges": [
+      {
+        "parent": "LiquidAI/LFM3-1.7B",
+        "kind": "fine_tuned_from"
+      }
+    ]
+  },
+  "ytfsic/LFM3-1.7B-Hindsight-Unified-v2-GGUF": {
+    "classes": [
+      "quantized"
+    ],
+    "description": "The GGUF conversion of Hindsight Unified v2, a community LFM3 fine-tune for agent-memory tasks. The source checkpoint is linked separately.",
+    "editorial_note": "The LFM Open License v1.0 applies. Task evaluations are publisher reports, not independent validation.",
+    "source": "https://huggingface.co/ytfsic/LFM3-1.7B-Hindsight-Unified-v2-GGUF/blob/16906f54d7143eb00d309b29c00c0ba865cbcffa/README.md",
+    "evidence": "Structured metadata explicitly declares quantized ancestry from the Hindsight Unified v2 checkpoint; the card describes the available conversion formats.",
+    "edges": [
+      {
+        "parent": "ytfsic/LFM3-1.7B-Hindsight-Unified-v2",
+        "kind": "quantized_from"
+      }
+    ]
+  },
+  "webmp3/Sakura-Swift-Qwen4-35B-A3B-Uncensored-GGUF": {
+    "classes": [
+      "quantized"
+    ],
+    "description": "A community collection of split GGUF files for a modified Swift Qwen4 checkpoint. Structured metadata declares Swift-Qwen4-35B-A3B ancestry; intermediary modifications are described in the source card.",
+    "editorial_note": "Upstream benchmark claims are not independent validation. Follow the source card for split-file requirements and provenance.",
+    "source": "https://huggingface.co/webmp3/Sakura-Swift-Qwen4-35B-A3B-Uncensored-GGUF/blob/e2cdefaf796d8a0e1581beb9a807346348ce45c7/README.md",
+    "evidence": "The card describes modified Swift Qwen4 GGUF artifacts across multiple precisions and distinguishes copied files from a locally assembled Q6 build. Exact intermediary repository ancestry is not added as a reviewed edge.",
+    "edges": []
+  },
+  "Animateus/gemma-3-1b-pt-nb-en-GGUF": {
+    "classes": [
+      "pruned",
+      "quantized"
+    ],
+    "description": "A community GGUF conversion of google/gemma-3-1b-pt, with vocabulary and embedding rows trimmed for Norwegian Bokmål and American English, followed by Q6_K quantization.",
+    "editorial_note": "Vocabulary pruning and quantization are separate transformations. Publisher measurements are not independent validation; consult the upstream and repository license terms.",
+    "source": "https://huggingface.co/Animateus/gemma-3-1b-pt-nb-en-GGUF/blob/4d656936e7358d9e79898c8898f6fd3903873df3/README.md",
+    "evidence": "The card identifies the upstream checkpoint, describes removing token-embedding rows and tokenizer entries, and documents conversion, trimming and Q6_K quantization.",
+    "edges": [
+      {
+        "parent": "google/gemma-3-1b-pt",
+        "kind": "pruned_from"
+      },
+      {
+        "parent": "google/gemma-3-1b-pt",
+        "kind": "quantized_from"
+      }
+    ]
+  },
+  "Animateus/gemma-3-1b-pt-da-en-GGUF": {
+    "classes": [
+      "pruned",
+      "quantized"
+    ],
+    "description": "A community GGUF conversion of google/gemma-3-1b-pt, with vocabulary and embedding rows trimmed for Danish and American English, followed by Q6_K quantization.",
+    "editorial_note": "Vocabulary pruning and quantization are separate transformations. Publisher measurements are not independent validation; consult the upstream and repository license terms.",
+    "source": "https://huggingface.co/Animateus/gemma-3-1b-pt-da-en-GGUF/blob/058f191646d4d2fb12eb8e0cfa95dc90fb36562d/README.md",
+    "evidence": "The card identifies the upstream checkpoint, describes removing token-embedding rows and tokenizer entries, and documents conversion, trimming and Q6_K quantization.",
+    "edges": [
+      {
+        "parent": "google/gemma-3-1b-pt",
+        "kind": "pruned_from"
+      },
+      {
+        "parent": "google/gemma-3-1b-pt",
+        "kind": "quantized_from"
+      }
+    ]
+  },
+  "Animateus/gemma-3-1b-pt-sv-en-GGUF": {
+    "classes": [
+      "pruned",
+      "quantized"
+    ],
+    "description": "A community GGUF conversion of google/gemma-3-1b-pt, with vocabulary and embedding rows trimmed for Swedish and American English, followed by Q6_K quantization.",
+    "editorial_note": "Vocabulary pruning and quantization are separate transformations. Publisher measurements are not independent validation; consult the upstream and repository license terms.",
+    "source": "https://huggingface.co/Animateus/gemma-3-1b-pt-sv-en-GGUF/blob/1a88464ee960900a8634d4c9da28400f6bea5fc9/README.md",
+    "evidence": "The card identifies the upstream checkpoint, describes removing token-embedding rows and tokenizer entries, and documents conversion, trimming and Q6_K quantization.",
+    "edges": [
+      {
+        "parent": "google/gemma-3-1b-pt",
+        "kind": "pruned_from"
+      },
+      {
+        "parent": "google/gemma-3-1b-pt",
+        "kind": "quantized_from"
+      }
+    ]
+  },
+  "Animateus/gemma-3-1b-pt-cs-en-GGUF": {
+    "classes": [
+      "pruned",
+      "quantized"
+    ],
+    "description": "A community GGUF conversion of google/gemma-3-1b-pt, with vocabulary and embedding rows trimmed for Czech and American English, followed by Q6_K quantization.",
+    "editorial_note": "Vocabulary pruning and quantization are separate transformations. Publisher measurements are not independent validation; consult the upstream and repository license terms.",
+    "source": "https://huggingface.co/Animateus/gemma-3-1b-pt-cs-en-GGUF/blob/e016472f40b00d77b46ee6d350e4dd934dc4e9b8/README.md",
+    "evidence": "The card identifies the upstream checkpoint, describes removing token-embedding rows and tokenizer entries, and documents conversion, trimming and Q6_K quantization.",
+    "edges": [
+      {
+        "parent": "google/gemma-3-1b-pt",
+        "kind": "pruned_from"
+      },
+      {
+        "parent": "google/gemma-3-1b-pt",
+        "kind": "quantized_from"
+      }
+    ]
+  },
+  "Animateus/gemma-3-1b-pt-nl-en-GGUF": {
+    "classes": [
+      "pruned",
+      "quantized"
+    ],
+    "description": "A community GGUF conversion of google/gemma-3-1b-pt, with vocabulary and embedding rows trimmed for Dutch and American English, followed by Q6_K quantization.",
+    "editorial_note": "Vocabulary pruning and quantization are separate transformations. Publisher measurements are not independent validation; consult the upstream and repository license terms.",
+    "source": "https://huggingface.co/Animateus/gemma-3-1b-pt-nl-en-GGUF/blob/3087d1b6e9b6bf1e8a5623c4206c5a982d390fa3/README.md",
+    "evidence": "The card identifies the upstream checkpoint, describes removing token-embedding rows and tokenizer entries, and documents conversion, trimming and Q6_K quantization.",
+    "edges": [
+      {
+        "parent": "google/gemma-3-1b-pt",
+        "kind": "pruned_from"
+      },
+      {
+        "parent": "google/gemma-3-1b-pt",
+        "kind": "quantized_from"
+      }
+    ]
+  },
+  "Animateus/gemma-3-1b-pt-pt-en-GGUF": {
+    "classes": [
+      "pruned",
+      "quantized"
+    ],
+    "description": "A community GGUF conversion of google/gemma-3-1b-pt, with vocabulary and embedding rows trimmed for Portuguese and American English, followed by Q6_K quantization.",
+    "editorial_note": "Vocabulary pruning and quantization are separate transformations. Publisher measurements are not independent validation; consult the upstream and repository license terms.",
+    "source": "https://huggingface.co/Animateus/gemma-3-1b-pt-pt-en-GGUF/blob/b83c7a23eb847fa4d08df8de0ecfdf17088e1f31/README.md",
+    "evidence": "The card identifies the upstream checkpoint, describes removing token-embedding rows and tokenizer entries, and documents conversion, trimming and Q6_K quantization.",
+    "edges": [
+      {
+        "parent": "google/gemma-3-1b-pt",
+        "kind": "pruned_from"
+      },
+      {
+        "parent": "google/gemma-3-1b-pt",
+        "kind": "quantized_from"
+      }
+    ]
+  },
+  "Animateus/gemma-3-1b-pt-it-en-GGUF": {
+    "classes": [
+      "pruned",
+      "quantized"
+    ],
+    "description": "A community GGUF conversion of google/gemma-3-1b-pt, with vocabulary and embedding rows trimmed for Italian and American English, followed by Q6_K quantization.",
+    "editorial_note": "Vocabulary pruning and quantization are separate transformations. Publisher measurements are not independent validation; consult the upstream and repository license terms.",
+    "source": "https://huggingface.co/Animateus/gemma-3-1b-pt-it-en-GGUF/blob/249ef15020557a5e86889db6febd57749fe6629c/README.md",
+    "evidence": "The card identifies the upstream checkpoint, describes removing token-embedding rows and tokenizer entries, and documents conversion, trimming and Q6_K quantization.",
+    "edges": [
+      {
+        "parent": "google/gemma-3-1b-pt",
+        "kind": "pruned_from"
+      },
+      {
+        "parent": "google/gemma-3-1b-pt",
+        "kind": "quantized_from"
+      }
+    ]
+  },
+  "Animateus/gemma-3-1b-pt-fr-en-GGUF": {
+    "classes": [
+      "pruned",
+      "quantized"
+    ],
+    "description": "A community GGUF conversion of google/gemma-3-1b-pt, with vocabulary and embedding rows trimmed for French and American English, followed by Q6_K quantization.",
+    "editorial_note": "Vocabulary pruning and quantization are separate transformations. Publisher measurements are not independent validation; consult the upstream and repository license terms.",
+    "source": "https://huggingface.co/Animateus/gemma-3-1b-pt-fr-en-GGUF/blob/e6349c2cd1a3684a0c6a93b61a8a3278875052cb/README.md",
+    "evidence": "The card identifies the upstream checkpoint, describes removing token-embedding rows and tokenizer entries, and documents conversion, trimming and Q6_K quantization.",
+    "edges": [
+      {
+        "parent": "google/gemma-3-1b-pt",
+        "kind": "pruned_from"
+      },
+      {
+        "parent": "google/gemma-3-1b-pt",
+        "kind": "quantized_from"
+      }
+    ]
+  },
+  "Animateus/gemma-3-1b-pt-es-en-GGUF": {
+    "classes": [
+      "pruned",
+      "quantized"
+    ],
+    "description": "A community GGUF conversion of google/gemma-3-1b-pt, with vocabulary and embedding rows trimmed for Spanish and American English, followed by Q6_K quantization.",
+    "editorial_note": "Vocabulary pruning and quantization are separate transformations. Publisher measurements are not independent validation; consult the upstream and repository license terms.",
+    "source": "https://huggingface.co/Animateus/gemma-3-1b-pt-es-en-GGUF/blob/9dfebc59001fbe87672f93e78cb7f9526febbdda/README.md",
+    "evidence": "The card identifies the upstream checkpoint, describes removing token-embedding rows and tokenizer entries, and documents conversion, trimming and Q6_K quantization.",
+    "edges": [
+      {
+        "parent": "google/gemma-3-1b-pt",
+        "kind": "pruned_from"
+      },
+      {
+        "parent": "google/gemma-3-1b-pt",
+        "kind": "quantized_from"
+      }
+    ]
+  },
+  "Animateus/gemma-3-1b-pt-de-en-GGUF": {
+    "classes": [
+      "pruned",
+      "quantized"
+    ],
+    "description": "A community GGUF conversion of google/gemma-3-1b-pt, with vocabulary and embedding rows trimmed for German and American English, followed by Q6_K quantization.",
+    "editorial_note": "Vocabulary pruning and quantization are separate transformations. Publisher measurements are not independent validation; consult the upstream and repository license terms.",
+    "source": "https://huggingface.co/Animateus/gemma-3-1b-pt-de-en-GGUF/blob/30a8fb7df0cc6a7112eb7547d693882f2b710a07/README.md",
+    "evidence": "The card identifies the upstream checkpoint, describes removing token-embedding rows and tokenizer entries, and documents conversion, trimming and Q6_K quantization.",
+    "edges": [
+      {
+        "parent": "google/gemma-3-1b-pt",
+        "kind": "pruned_from"
+      },
+      {
+        "parent": "google/gemma-3-1b-pt",
+        "kind": "quantized_from"
+      }
+    ]
+  },
+  "Animateus/gemma-3-1b-pt-zh-GGUF": {
+    "classes": [
+      "pruned",
+      "quantized"
+    ],
+    "description": "A community GGUF conversion of google/gemma-3-1b-pt, with vocabulary and embedding rows trimmed for Chinese, followed by Q6_K quantization.",
+    "editorial_note": "Vocabulary pruning and quantization are separate transformations. Publisher measurements are not independent validation; consult the upstream and repository license terms.",
+    "source": "https://huggingface.co/Animateus/gemma-3-1b-pt-zh-GGUF/blob/958a6349f9bd1b77ba2b8cf01faf8509cf78842f/README.md",
+    "evidence": "The card identifies the upstream checkpoint, describes removing token-embedding rows and tokenizer entries, and documents conversion, trimming and Q6_K quantization.",
+    "edges": [
+      {
+        "parent": "google/gemma-3-1b-pt",
+        "kind": "pruned_from"
+      },
+      {
+        "parent": "google/gemma-3-1b-pt",
+        "kind": "quantized_from"
+      }
+    ]
+  },
+  "Animateus/gemma-3-1b-pt-vi-GGUF": {
+    "classes": [
+      "pruned",
+      "quantized"
+    ],
+    "description": "A community GGUF conversion of google/gemma-3-1b-pt, with vocabulary and embedding rows trimmed for Vietnamese, followed by Q6_K quantization.",
+    "editorial_note": "Vocabulary pruning and quantization are separate transformations. Publisher measurements are not independent validation; consult the upstream and repository license terms.",
+    "source": "https://huggingface.co/Animateus/gemma-3-1b-pt-vi-GGUF/blob/c8931885cd51ec4e1c8582e3cff057e69301224b/README.md",
+    "evidence": "The card identifies the upstream checkpoint, describes removing token-embedding rows and tokenizer entries, and documents conversion, trimming and Q6_K quantization.",
+    "edges": [
+      {
+        "parent": "google/gemma-3-1b-pt",
+        "kind": "pruned_from"
+      },
+      {
+        "parent": "google/gemma-3-1b-pt",
+        "kind": "quantized_from"
+      }
+    ]
+  },
+  "Animateus/gemma-3-1b-pt-ru-GGUF": {
+    "classes": [
+      "pruned",
+      "quantized"
+    ],
+    "description": "A community GGUF conversion of google/gemma-3-1b-pt, with vocabulary and embedding rows trimmed for Russian, followed by Q6_K quantization.",
+    "editorial_note": "Vocabulary pruning and quantization are separate transformations. Publisher measurements are not independent validation; consult the upstream and repository license terms.",
+    "source": "https://huggingface.co/Animateus/gemma-3-1b-pt-ru-GGUF/blob/134bd49f9a9543c5abd02896515113d4884ee0b0/README.md",
+    "evidence": "The card identifies the upstream checkpoint, describes removing token-embedding rows and tokenizer entries, and documents conversion, trimming and Q6_K quantization.",
+    "edges": [
+      {
+        "parent": "google/gemma-3-1b-pt",
+        "kind": "pruned_from"
+      },
+      {
+        "parent": "google/gemma-3-1b-pt",
+        "kind": "quantized_from"
+      }
+    ]
+  },
+  "Animateus/gemma-3-1b-pt-tr-GGUF": {
+    "classes": [
+      "pruned",
+      "quantized"
+    ],
+    "description": "A community GGUF conversion of google/gemma-3-1b-pt, with vocabulary and embedding rows trimmed for Turkish, followed by Q6_K quantization.",
+    "editorial_note": "Vocabulary pruning and quantization are separate transformations. Publisher measurements are not independent validation; consult the upstream and repository license terms.",
+    "source": "https://huggingface.co/Animateus/gemma-3-1b-pt-tr-GGUF/blob/f09b0bc08c4e40794ba41c85770a2fc35200b378/README.md",
+    "evidence": "The card identifies the upstream checkpoint, describes removing token-embedding rows and tokenizer entries, and documents conversion, trimming and Q6_K quantization.",
+    "edges": [
+      {
+        "parent": "google/gemma-3-1b-pt",
+        "kind": "pruned_from"
+      },
+      {
+        "parent": "google/gemma-3-1b-pt",
+        "kind": "quantized_from"
+      }
+    ]
   }
 }

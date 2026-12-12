@@ -1,0 +1,93 @@
+{
+  "source_url": "https://huggingface.co/api/models/Animateus/gemma-3-1b-pt-hu-en-GGUF",
+  "fetched_at": "2026-12-12T20:20:34.251722+00:00",
+  "etag": null,
+  "metadata": {
+    "_id": "6b1da3bee518af92e6603334",
+    "id": "Animateus/gemma-3-1b-pt-hu-en-GGUF",
+    "private": false,
+    "pipeline_tag": "text-generation",
+    "tags": [
+      "gguf",
+      "llama.cpp",
+      "gemma",
+      "gemma3",
+      "text-generation",
+      "base_model:google/gemma-3-1b-pt",
+      "base_model:quantized:google/gemma-3-1b-pt",
+      "license:gemma",
+      "endpoints_compatible",
+      "region:us",
+      "imatrix"
+    ],
+    "downloads": 0,
+    "likes": 0,
+    "modelId": "Animateus/gemma-3-1b-pt-hu-en-GGUF",
+    "author": "Animateus",
+    "sha": "b44dbe210852b2d275d46a54b870f0781e51391d",
+    "lastModified": "2026-12-12T19:43:38.000Z",
+    "gated": false,
+    "disabled": false,
+    "widgetData": [
+      {
+        "text": "Hi, what can you help me with?"
+      },
+      {
+        "text": "What is 84 * 3 / 2?"
+      },
+      {
+        "text": "Tell me an interesting fact about the universe!"
+      },
+      {
+        "text": "Explain quantum computing in simple terms."
+      }
+    ],
+    "model-index": null,
+    "config": {},
+    "cardData": {
+      "license": "gemma",
+      "base_model": "google/gemma-3-1b-pt",
+      "tags": [
+        "gguf",
+        "llama.cpp",
+        "gemma",
+        "gemma3"
+      ],
+      "pipeline_tag": "text-generation"
+    },
+    "gguf": {
+      "total": 802562176,
+      "architecture": "gemma3",
+      "context_length": 32768,
+      "quantize_imatrix_file": ".build/vocabtrim/1b/card/imatrix.gguf",
+      "bos_token": "<bos>",
+      "eos_token": "<eos>",
+      "totalFileSize": 797751648
+    },
+    "siblings": [
+      {
+        "rfilename": ".gitattributes"
+      },
+      {
+        "rfilename": "LICENSE"
+      },
+      {
+        "rfilename": "NOTICE"
+      },
+      {
+        "rfilename": "PROHIBITED_USE_POLICY.md"
+      },
+      {
+        "rfilename": "README.md"
+      },
+      {
+        "rfilename": "gemma-3-1b-pt-hu-en.Q6_K.gguf"
+      }
+    ],
+    "spaces": [],
+    "createdAt": "2026-12-12T19:42:54.000Z",
+    "usedStorage": 797751648
+  },
+  "config": null,
+  "config_error": "HTTP Error 404: Not Found"
+}

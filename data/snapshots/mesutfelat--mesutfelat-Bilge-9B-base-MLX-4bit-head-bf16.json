@@ -1,0 +1,201 @@
+{
+  "source_url": "https://huggingface.co/api/models/mesutfelat/mesutfelat-Bilge-9B-base-MLX-4bit-head-bf16",
+  "fetched_at": "2026-12-12T20:20:31.658426+00:00",
+  "etag": null,
+  "metadata": {
+    "_id": "6b1da9a36855ccb4f71f62a6",
+    "id": "mesutfelat/mesutfelat-Bilge-9B-base-MLX-4bit-head-bf16",
+    "private": false,
+    "pipeline_tag": "text-generation",
+    "library_name": "mlx",
+    "tags": [
+      "mlx",
+      "safetensors",
+      "qwen3",
+      "turkish",
+      "base-model",
+      "text-generation",
+      "tr",
+      "en",
+      "base_model:BILGEM-AI/Bilge-9B-base",
+      "base_model:quantized:BILGEM-AI/Bilge-9B-base",
+      "license:other",
+      "4-bit",
+      "region:us"
+    ],
+    "downloads": 0,
+    "likes": 0,
+    "modelId": "mesutfelat/mesutfelat-Bilge-9B-base-MLX-4bit-head-bf16",
+    "author": "mesutfelat",
+    "sha": "98c3619c4428858c2d3b6ceb80cf396c95735d65",
+    "lastModified": "2026-12-12T20:15:33.000Z",
+    "gated": false,
+    "disabled": false,
+    "model-index": null,
+    "config": {
+      "architectures": [
+        "Qwen3ForCausalLM"
+      ],
+      "model_type": "qwen3",
+      "quantization_config": {
+        "bits": 4
+      },
+      "tokenizer_config": {
+        "bos_token": "<|im_start|>",
+        "eos_token": "<|im_end|>",
+        "pad_token": "<|pad|>"
+      }
+    },
+    "cardData": {
+      "license": "other",
+      "license_name": "bilge-community-1.0",
+      "license_link": "LICENSE",
+      "base_model": "BILGEM-AI/Bilge-9B-base",
+      "base_model_relation": "quantized",
+      "library_name": "mlx",
+      "pipeline_tag": "text-generation",
+      "tags": [
+        "mlx",
+        "turkish",
+        "base-model"
+      ],
+      "language": [
+        "tr",
+        "en"
+      ]
+    },
+    "siblings": [
+      {
+        "rfilename": ".gitattributes"
+      },
+      {
+        "rfilename": "LICENSE"
+      },
+      {
+        "rfilename": "NOTICE"
+      },
+      {
+        "rfilename": "README.md"
+      },
+      {
+        "rfilename": "TRADEMARK.md"
+      },
+      {
+        "rfilename": "config.json"
+      },
+      {
+        "rfilename": "generation_config.json"
+      },
+      {
+        "rfilename": "model-00001-of-00002.safetensors"
+      },
+      {
+        "rfilename": "model-00002-of-00002.safetensors"
+      },
+      {
+        "rfilename": "model.safetensors.index.json"
+      },
+      {
+        "rfilename": "tokenizer.json"
+      },
+      {
+        "rfilename": "tokenizer_config.json"
+      }
+    ],
+    "spaces": [],
+    "createdAt": "2026-12-12T20:08:03.000Z",
+    "safetensors": {
+      "parameters": {
+        "BF16": 590132224,
+        "U32": 8441561088
+      },
+      "total": 9031693312
+    },
+    "usedStorage": 5939603062
+  },
+  "config": {
+    "architectures": [
+      "Qwen3ForCausalLM"
+    ],
+    "attention_bias": false,
+    "attention_dropout": 0.0,
+    "bos_token_id": 0,
+    "dtype": "bfloat16",
+    "eos_token_id": [
+      1
+    ],
+    "head_dim": 128,
+    "hidden_act": "silu",
+    "hidden_size": 4096,
+    "initializer_range": 0.02,
+    "intermediate_size": 14336,
+    "layer_types": [
+      "full_attention",
+      "full_attention",
+      "full_attention",
+      "full_attention",
+      "full_attention",
+      "full_attention",
+      "full_attention",
+      "full_attention",
+      "full_attention",
+      "full_attention",
+      "full_attention",
+      "full_attention",
+      "full_attention",
+      "full_attention",
+      "full_attention",
+      "full_attention",
+      "full_attention",
+      "full_attention",
+      "full_attention",
+      "full_attention",
+      "full_attention",
+      "full_attention",
+      "full_attention",
+      "full_attention",
+      "full_attention",
+      "full_attention",
+      "full_attention",
+      "full_attention",
+      "full_attention",
+      "full_attention",
+      "full_attention",
+      "full_attention",
+      "full_attention",
+      "full_attention",
+      "full_attention",
+      "full_attention"
+    ],
+    "max_position_embeddings": 40960,
+    "max_window_layers": 36,
+    "model_type": "qwen3",
+    "num_attention_heads": 32,
+    "num_hidden_layers": 36,
+    "num_key_value_heads": 8,
+    "pad_token_id": 2,
+    "quantization": {
+      "group_size": 64,
+      "bits": 4,
+      "mode": "affine"
+    },
+    "quantization_config": {
+      "group_size": 64,
+      "bits": 4,
+      "mode": "affine"
+    },
+    "rms_norm_eps": 1e-06,
+    "rope_parameters": {
+      "rope_theta": 1000000,
+      "rope_type": "default"
+    },
+    "rope_theta": 1000000,
+    "sliding_window": null,
+    "tie_word_embeddings": false,
+    "transformers_version": "5.5.4",
+    "use_cache": true,
+    "use_sliding_window": false,
+    "vocab_size": 144000
+  },
+  "config_error": null
+}
