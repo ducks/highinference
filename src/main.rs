@@ -1,6 +1,7 @@
 use anyhow::{Result, ensure};
 use clap::{Parser, Subcommand};
 use highinference::{
+    discovery,
     domain::{EvidenceKind, Fact},
     ingestion, storage, web,
 };
@@ -22,6 +23,16 @@ struct Cli {
 }
 #[derive(Subcommand)]
 enum Command {
+    /// Propose new repositories for review without opening the database.
+    Discover {
+        #[arg(long, default_value = "data/discovery.json")]
+        config: PathBuf,
+        #[arg(long, default_value = "data/curated.txt")]
+        list: PathBuf,
+        /// Write a new file; existing files are never overwritten. Default: stdout.
+        #[arg(long)]
+        output: Option<PathBuf>,
+    },
     Serve {
         #[arg(long, env = "BIND", default_value = "127.0.0.1:3000")]
         bind: String,
@@ -59,11 +70,33 @@ async fn main() -> Result<()> {
         )
         .init();
     let cli = Cli::parse();
+    if let Command::Discover {
+        config,
+        list,
+        output,
+    } = &cli.command
+    {
+        let config = serde_json::from_slice(&std::fs::read(config)?)?;
+        let report = discovery::discover(&config, &ingestion::ids(list)?).await?;
+        if let Some(path) = output {
+            use std::io::Write;
+            let mut file = std::fs::OpenOptions::new()
+                .write(true)
+                .create_new(true)
+                .open(path)?;
+            file.write_all(report.as_bytes())?;
+            eprintln!("Wrote discovery candidates to {}", path.display());
+        } else {
+            print!("{report}");
+        }
+        return Ok(());
+    }
     if cli.database == "sqlite://var/highinference.sqlite" {
         std::fs::create_dir_all("var")?;
     }
     let pool = storage::connect(&cli.database).await?;
     match cli.command {
+        Command::Discover { .. } => unreachable!("handled before opening database"),
         Command::Serve { bind, base_url } => {
             let url = url::Url::parse(&base_url)?;
             ensure!(

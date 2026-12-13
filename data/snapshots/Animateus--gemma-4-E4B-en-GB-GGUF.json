@@ -1,0 +1,90 @@
+{
+  "source_url": "https://huggingface.co/api/models/Animateus/gemma-4-E4B-en-GB-GGUF",
+  "fetched_at": "2026-12-12T20:20:32.441748+00:00",
+  "etag": null,
+  "metadata": {
+    "_id": "6b1da766f24ef608ec634fea",
+    "id": "Animateus/gemma-4-E4B-en-GB-GGUF",
+    "private": false,
+    "pipeline_tag": "text-generation",
+    "tags": [
+      "gguf",
+      "llama.cpp",
+      "gemma",
+      "gemma4",
+      "text-generation",
+      "base_model:google/gemma-4-E4B",
+      "base_model:quantized:google/gemma-4-E4B",
+      "license:apache-2.0",
+      "endpoints_compatible",
+      "region:us",
+      "imatrix"
+    ],
+    "downloads": 0,
+    "likes": 0,
+    "modelId": "Animateus/gemma-4-E4B-en-GB-GGUF",
+    "author": "Animateus",
+    "sha": "b729470e83f0f6cf46ddac5f3bdc2e2db53d8b82",
+    "lastModified": "2026-12-12T20:01:59.000Z",
+    "gated": false,
+    "disabled": false,
+    "widgetData": [
+      {
+        "text": "Hi, what can you help me with?"
+      },
+      {
+        "text": "What is 84 * 3 / 2?"
+      },
+      {
+        "text": "Tell me an interesting fact about the universe!"
+      },
+      {
+        "text": "Explain quantum computing in simple terms."
+      }
+    ],
+    "model-index": null,
+    "config": {},
+    "cardData": {
+      "license": "apache-2.0",
+      "base_model": "google/gemma-4-E4B",
+      "tags": [
+        "gguf",
+        "llama.cpp",
+        "gemma",
+        "gemma4"
+      ],
+      "pipeline_tag": "text-generation"
+    },
+    "gguf": {
+      "total": 4974518826,
+      "architecture": "gemma4",
+      "context_length": 131072,
+      "quantize_imatrix_file": ".build/vocabtrim/e4b/card/imatrix.gguf",
+      "bos_token": "<bos>",
+      "eos_token": "<eos>",
+      "totalFileSize": 4119483776
+    },
+    "siblings": [
+      {
+        "rfilename": ".gitattributes"
+      },
+      {
+        "rfilename": "LICENSE"
+      },
+      {
+        "rfilename": "NOTICE"
+      },
+      {
+        "rfilename": "README.md"
+      },
+      {
+        "rfilename": "gemma-4-E4B-en-GB.Q6_K.gguf"
+      }
+    ],
+    "spaces": [],
+    "createdAt": "2026-12-12T19:58:30.000Z",
+    "usedStorage": 4119483776
+  },
+  "config": null,
+  "config_error": "HTTP Error 404: Not Found"
+}

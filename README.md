@@ -22,8 +22,8 @@ cargo run --locked -- serve --bind 127.0.0.1:3067 --base-url http://127.0.0.1:30
 
 The first launch creates `var/highinference.sqlite` and applies migrations.
 Import is explicit: the server never invents seed data or downloads models at
-startup. The included 48 snapshots were captured from public Hugging Face APIs
-on November 30, 2026. No model weights are downloaded, loaded or executed.
+startup. The included 92 snapshots were captured from public Hugging Face APIs
+on November 30 and December 12, 2026. No model weights are downloaded, loaded or executed.
 
 ## What works
 
@@ -39,6 +39,41 @@ on November 30, 2026. No model weights are downloaded, loaded or executed.
 - SQLite migrations and manual fact overrides that survive automated imports.
 
 ## Data operations
+
+Find candidates without changing the database or curated list:
+
+```sh
+make discover
+cargo run --locked -- discover --output /tmp/highinference-candidates.txt
+```
+
+Discovery reads `data/discovery.json`. The default query scans one page of up to
+100 recently created text-generation repositories and proposes at most 50 IDs
+not already in `data/curated.txt`. Duplicates, private and disabled entries are
+excluded. This is a bounded sample, not exhaustive discovery; repository creation
+is not a model release date. Gated entries may appear and require review.
+
+Edit the configuration's endpoint, query (for example `author`, `search`, or
+`sort`), and `max_candidates` without rebuilding. Use `--config` for another
+configuration and `--list` for a different exclusion list. Both scan and candidate
+limits must be between 1 and 100. The command uses the ingestion client's bounded
+response size, timeout and rate-limit retries. API reference:
+https://huggingface.co/docs/huggingface_hub/package_reference/hf_api#huggingface_hub.HfApi.list_models
+
+The output includes retrieval time and the source query as comments followed by
+repository IDs. `--output` creates a new file and refuses to overwrite an existing
+one. Review model cards, weight availability, licenses and relationships first;
+discovery does not assign classifications or infer lineage. Remove unwanted IDs
+from the candidate file, then import approved candidates with:
+
+```sh
+cargo run --locked -- sync --list /tmp/highinference-candidates.txt
+```
+
+Add approved IDs to `data/curated.txt` for subsequent refreshes (the existing
+100-entry sync limit still applies). Add source-reviewed claims separately to
+`data/curation.json` when justified. Discovery excludes the supplied list, not
+database contents, and does not run automatically on the server.
 
 ```sh
 cargo run --locked -- import

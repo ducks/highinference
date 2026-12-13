@@ -1,0 +1,11 @@
+{
+  "endpoint": "https://huggingface.co/api/models",
+  "query": {
+    "filter": "text-generation",
+    "sort": "createdAt",
+    "direction": "-1",
+    "limit": "100",
+    "full": "true"
+  },
+  "max_candidates": 50
+}

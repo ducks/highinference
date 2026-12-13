@@ -1,4 +1,4 @@
-.PHONY: dev import sync validate test build check fmt container release
+.PHONY: dev import sync discover validate test build check fmt container release
 
 dev: import
 	cargo run --locked -- serve
@@ -6,6 +6,8 @@ import:
 	cargo run --locked -- import
 sync:
 	cargo run --locked -- sync
+discover:
+	cargo run --locked -- discover
 validate:
 	cargo run --locked -- validate
 build:

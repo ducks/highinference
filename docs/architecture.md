@@ -25,7 +25,9 @@ model inference, model weight downloads, account system or production deployment
   state and separately stored manual fact overrides.
 - `services`: curated-scale filtering, sorting and projection into page views.
 - `web`: Axum handlers, Askama views, basic versioned read API and SVG specimens.
-- CLI: serve, import, sync, validate, override. Same services as the web app.
+- `discovery`: bounded, configurable Hub listing queries producing candidate IDs
+  for human review; no database access or automatic taxonomy claims.
+- CLI: serve, discover, import, sync, validate, override. Same services as the web app.
 
 SQLite WAL, foreign keys, busy timeout; no compile-time database connection needed.
 The small curated collection is filtered in memory after database retrieval. Scale
